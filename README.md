@@ -2,7 +2,7 @@
 
 Every public-transport operator we can find, organised **country → city → operator**, each with a `feed.json` (GTFS URL + license + bbox). Scraped from open catalogs + agency/gov sites, LLM-normalized when the source isn't already GTFS. Priority: 🇫🇷 France, 🇺🇸 USA.
 
-**30719 feeds · 20255 cities · 117 countries** · updated automatically.
+**30752 feeds · 20255 cities · 117 countries** · updated automatically.
 
 ## Layout
 ```
@@ -15,13 +15,13 @@ Every public-transport operator we can find, organised **country → city → op
 
 | Country | Feeds | Cities | Operators |
 |---|--:|--:|--:|
-| 🇫🇷 France | 3998 | 2941 | 3082 |
-| 🇺🇸 United States | 2523 | 1025 | 2470 |
+| 🇫🇷 France | 4017 | 2941 | 3085 |
+| 🇺🇸 United States | 2528 | 1025 | 2473 |
 | 🇩🇪 Germany | 7891 | 7218 | 7891 |
 | 🇬🇧 United Kingdom | 4054 | 3379 | 4054 |
-| 🇯🇵 Japan | 2398 | 602 | 2398 |
+| 🇯🇵 Japan | 2401 | 602 | 2401 |
 | 🇨🇭 Switzerland | 1829 | 1352 | 1829 |
-| 🇽🇽 XX | 1603 | 1 | 1591 |
+| 🇽🇽 XX | 1608 | 1 | 1596 |
 | 🇨🇿 Czechia | 1424 | 1252 | 1424 |
 | 🇳🇱 Netherlands | 738 | 672 | 738 |
 | 🇦🇹 Austria | 518 | 15 | 42 |
@@ -31,7 +31,7 @@ Every public-transport operator we can find, organised **country → city → op
 | 🇸🇻 SV | 295 | 1 | 295 |
 | 🇪🇸 Spain | 243 | 112 | 236 |
 | 🇮🇹 Italy | 241 | 126 | 240 |
-| 🇵🇱 Poland | 182 | 117 | 179 |
+| 🇵🇱 Poland | 183 | 117 | 179 |
 | 🇱🇺 Luxembourg | 156 | 141 | 146 |
 | 🇧🇷 Brazil | 149 | 81 | 149 |
 | 🇸🇪 Sweden | 141 | 46 | 141 |

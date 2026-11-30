@@ -1,0 +1,17 @@
+{
+  "agency": {
+    "name": "HAKUBAVALLEY事務局",
+    "country": "JP",
+    "subdivision": "Nagano",
+    "city": null
+  },
+  "feed": {
+    "format": "gtfs",
+    "url": "https://api.gtfs-data.jp/v2/organizations/hakubavalley/feeds/bus-hakubavalley-nagano-jp/files/feed.zip",
+    "mdb_id": "jp-hakubavalley-bus-hakubavalley-nagano-jp",
+    "license": "CC BY 4.0"
+  },
+  "bbox": null,
+  "source": "mobility-database",
+  "status": "active"
+}

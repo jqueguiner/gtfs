@@ -1,0 +1,17 @@
+{
+  "agency": {
+    "name": "hctd tx us rt",
+    "country": "XX",
+    "subdivision": null,
+    "city": null
+  },
+  "feed": {
+    "format": "gtfs",
+    "url": "https://api.us.sparelabs.com/v1/fixedRoute/public/a376fec9-97da-4d25-aa03-f0fbc665e4fa/gtfs-rt/service-alerts.pb",
+    "mdb_id": "rt-al-f-hctd~tx~us~rt",
+    "license": null
+  },
+  "bbox": null,
+  "source": "gtfs-rt",
+  "status": "active"
+}
