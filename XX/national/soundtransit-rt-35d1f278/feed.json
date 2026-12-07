@@ -1,0 +1,17 @@
+{
+  "agency": {
+    "name": "soundtransit rt",
+    "country": "XX",
+    "subdivision": null,
+    "city": null
+  },
+  "feed": {
+    "format": "gtfs",
+    "url": "https://feeds.soundtransit.org/trip_updates.pb",
+    "mdb_id": "rt-tr-f-soundtransit~rt-2",
+    "license": null
+  },
+  "bbox": null,
+  "source": "gtfs-rt",
+  "status": "active"
+}

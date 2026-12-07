@@ -1,0 +1,17 @@
+{
+  "agency": {
+    "name": "soundtransit piercetransit rt alerts",
+    "country": "XX",
+    "subdivision": null,
+    "city": null
+  },
+  "feed": {
+    "format": "gtfs",
+    "url": "https://s3.amazonaws.com/stx-pt-service-alerts-prod/alerts.pb",
+    "mdb_id": "rt-al-f-soundtransit~piercetransit~rt~alerts",
+    "license": null
+  },
+  "bbox": null,
+  "source": "gtfs-rt",
+  "status": "active"
+}

@@ -1,0 +1,17 @@
+{
+  "agency": {
+    "name": "soundtransit rt",
+    "country": "XX",
+    "subdivision": null,
+    "city": null
+  },
+  "feed": {
+    "format": "gtfs",
+    "url": "https://s3.amazonaws.com/st-service-alerts-prod/alerts.pb",
+    "mdb_id": "rt-al-f-soundtransit~rt-2",
+    "license": null
+  },
+  "bbox": null,
+  "source": "gtfs-rt",
+  "status": "active"
+}

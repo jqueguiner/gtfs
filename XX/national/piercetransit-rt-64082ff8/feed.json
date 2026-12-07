@@ -1,0 +1,17 @@
+{
+  "agency": {
+    "name": "piercetransit rt",
+    "country": "XX",
+    "subdivision": null,
+    "city": null
+  },
+  "feed": {
+    "format": "gtfs",
+    "url": "https://api.goswift.ly/real-time/pierce-transit/gtfs-rt-vehicle-positions",
+    "mdb_id": "rt-ve-f-piercetransit~rt-2",
+    "license": null
+  },
+  "bbox": null,
+  "source": "gtfs-rt",
+  "status": "active"
+}

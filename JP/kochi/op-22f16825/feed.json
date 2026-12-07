@@ -1,0 +1,17 @@
+{
+  "agency": {
+    "name": "公益財団法人高知県観光コンベンション協会",
+    "country": "JP",
+    "subdivision": "Kochi",
+    "city": "Kochi"
+  },
+  "feed": {
+    "format": "gtfs",
+    "url": "https://api-public.odpt.org/api/v4/files/odpt/KochiTabi/myyubus.zip?date=current",
+    "mdb_id": "jp-gdjp-kochi-kanko-convention-GTFS-KVCA_MY-YUbus",
+    "license": "CC BY 4.0"
+  },
+  "bbox": null,
+  "source": "gtfs-data.jp",
+  "status": "active"
+}
