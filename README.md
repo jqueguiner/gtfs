@@ -2,7 +2,7 @@
 
 Every public-transport operator we can find, organised **country → city → operator**, each with a `feed.json` (GTFS URL + license + bbox). Scraped from open catalogs + agency/gov sites, LLM-normalized when the source isn't already GTFS. Priority: 🇫🇷 France, 🇺🇸 USA.
 
-**30787 feeds · 20256 cities · 117 countries** · updated automatically.
+**30867 feeds · 20260 cities · 117 countries** · updated automatically.
 
 ## Layout
 ```
@@ -15,13 +15,13 @@ Every public-transport operator we can find, organised **country → city → op
 
 | Country | Feeds | Cities | Operators |
 |---|--:|--:|--:|
-| 🇫🇷 France | 4042 | 2942 | 3087 |
-| 🇺🇸 United States | 2528 | 1025 | 2473 |
-| 🇩🇪 Germany | 7891 | 7218 | 7891 |
-| 🇬🇧 United Kingdom | 4054 | 3379 | 4054 |
-| 🇯🇵 Japan | 2402 | 602 | 2402 |
+| 🇫🇷 France | 4071 | 2942 | 3091 |
+| 🇺🇸 United States | 2534 | 1027 | 2479 |
+| 🇩🇪 Germany | 7894 | 7218 | 7894 |
+| 🇬🇧 United Kingdom | 4058 | 3379 | 4058 |
+| 🇯🇵 Japan | 2409 | 602 | 2409 |
 | 🇨🇭 Switzerland | 1829 | 1352 | 1829 |
-| 🇽🇽 XX | 1615 | 1 | 1603 |
+| 🇽🇽 XX | 1630 | 1 | 1619 |
 | 🇨🇿 Czechia | 1424 | 1252 | 1424 |
 | 🇳🇱 Netherlands | 738 | 672 | 738 |
 | 🇦🇹 Austria | 518 | 15 | 42 |
@@ -31,29 +31,29 @@ Every public-transport operator we can find, organised **country → city → op
 | 🇸🇻 SV | 295 | 1 | 295 |
 | 🇪🇸 Spain | 243 | 112 | 236 |
 | 🇮🇹 Italy | 241 | 126 | 240 |
-| 🇵🇱 Poland | 183 | 117 | 179 |
-| 🇱🇺 Luxembourg | 157 | 141 | 146 |
+| 🇵🇱 Poland | 184 | 117 | 179 |
+| 🇱🇺 Luxembourg | 158 | 141 | 146 |
 | 🇧🇷 Brazil | 149 | 81 | 149 |
 | 🇸🇪 Sweden | 141 | 46 | 141 |
 | 🇮🇪 Ireland | 116 | 27 | 116 |
-| 🇫🇮 Finland | 109 | 23 | 109 |
+| 🇫🇮 Finland | 114 | 23 | 114 |
 | 🇦🇺 Australia | 108 | 46 | 105 |
 | 🇱🇹 Lithuania | 85 | 31 | 85 |
 | 🇳🇴 Norway | 64 | 25 | 64 |
 | 🇵🇹 Portugal | 58 | 34 | 48 |
-| 🇱🇻 Latvia | 44 | 11 | 44 |
+| 🇱🇻 Latvia | 45 | 11 | 45 |
 | 🇹🇭 Thailand | 32 | 13 | 32 |
 | 🇭🇺 Hungary | 30 | 20 | 30 |
 | 🇪🇪 Estonia | 29 | 19 | 29 |
+| 🇷🇴 Romania | 29 | 18 | 24 |
 | 🇭🇷 Croatia | 29 | 22 | 29 |
-| 🇷🇴 Romania | 28 | 18 | 24 |
+| 🇺🇦 UA | 29 | 21 | 29 |
 | 🇸🇰 Slovakia | 28 | 20 | 28 |
-| 🇺🇦 UA | 28 | 20 | 28 |
+| 🇸🇮 Slovenia | 26 | 18 | 26 |
 | 🇹🇷 Turkey | 26 | 22 | 26 |
 | 🇳🇿 New Zealand | 25 | 11 | 24 |
 | 🇧🇪 Belgium | 24 | 13 | 24 |
 | 🇨🇳 CN | 22 | 13 | 22 |
-| 🇸🇮 Slovenia | 20 | 17 | 20 |
 | 🇹🇼 Taiwan | 20 | 12 | 19 |
 | 🇷🇸 Serbia | 18 | 12 | 18 |
 | 🇲🇾 Malaysia | 16 | 15 | 16 |

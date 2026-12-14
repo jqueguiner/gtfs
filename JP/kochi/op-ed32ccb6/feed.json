@@ -1,0 +1,17 @@
+{
+  "agency": {
+    "name": "高知県",
+    "country": "JP",
+    "subdivision": "Kochi",
+    "city": "Kochi"
+  },
+  "feed": {
+    "format": "gtfs",
+    "url": "https://api-public.odpt.org/api/v4/files/odpt/KochiPref/prefferry.zip?date=current",
+    "mdb_id": "jp-gdjp-kochi_pref-GTFS-Kochipref_Ferry",
+    "license": "CC BY 4.0"
+  },
+  "bbox": null,
+  "source": "gtfs-data.jp",
+  "status": "active"
+}

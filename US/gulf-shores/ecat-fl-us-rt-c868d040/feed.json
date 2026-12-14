@@ -1,0 +1,17 @@
+{
+  "agency": {
+    "name": "ecat fl us rt",
+    "country": "US",
+    "subdivision": "Alabama",
+    "city": "Gulf Shores"
+  },
+  "feed": {
+    "format": "gtfs",
+    "url": "https://passio3.com/ecat/passioTransit/gtfs/realtime/serviceAlerts",
+    "mdb_id": "rt-al-f-dj3-ecat~fl~us~rt",
+    "license": null
+  },
+  "bbox": null,
+  "source": "gtfs-rt",
+  "status": "active"
+}

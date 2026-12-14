@@ -1,0 +1,17 @@
+{
+  "agency": {
+    "name": "Ternopil via EasyWay",
+    "country": "UA",
+    "subdivision": "Ternopil Oblast",
+    "city": "Ternopil"
+  },
+  "feed": {
+    "format": "gtfs",
+    "url": "http://track.ua-gis.com/gtfs/ternopil/static.zip",
+    "mdb_id": "ua-ternopil-easyway-static",
+    "license": "CC-BY-4.0"
+  },
+  "bbox": null,
+  "source": "mobility-database",
+  "status": "active"
+}

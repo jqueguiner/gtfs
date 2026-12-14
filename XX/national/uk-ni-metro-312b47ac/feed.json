@@ -1,0 +1,17 @@
+{
+  "agency": {
+    "name": "Uk~Ni~Metro",
+    "country": "XX",
+    "subdivision": null,
+    "city": null
+  },
+  "feed": {
+    "format": "gtfs",
+    "url": "https://gtfs-source-feeds.transit.land/uk-ni-metro.zip",
+    "mdb_id": "f-uk~ni~metro",
+    "license": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+  },
+  "bbox": null,
+  "source": "transitland-atlas",
+  "status": "active"
+}

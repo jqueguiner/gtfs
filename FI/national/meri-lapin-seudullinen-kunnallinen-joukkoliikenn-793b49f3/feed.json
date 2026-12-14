@@ -1,0 +1,17 @@
+{
+  "agency": {
+    "name": "Meri-Lapin seudullinen kunnallinen joukkoliikenneviranomainen",
+    "country": "FI",
+    "subdivision": null,
+    "city": null
+  },
+  "feed": {
+    "format": "gtfs",
+    "url": "https://minfoapi.matkahuolto.fi/gtfs/7240/gtfs.zip",
+    "mdb_id": "fi-minfoapi-matkahuolto-fi-gtfs-7240-gtfs-zip",
+    "license": "CC BY 4.0"
+  },
+  "bbox": null,
+  "source": "mobility-database",
+  "status": "active"
+}

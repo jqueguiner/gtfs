@@ -1,0 +1,17 @@
+{
+  "agency": {
+    "name": "Hello Paris Services",
+    "country": "FR",
+    "subdivision": "Île-de-France",
+    "city": null
+  },
+  "feed": {
+    "format": "gtfs",
+    "url": "https://gtfs-rt.cdgexpress.com/gtfs.zip",
+    "mdb_id": "tdg-84347",
+    "license": "notspecified"
+  },
+  "bbox": null,
+  "source": "mobility-database",
+  "status": "active"
+}

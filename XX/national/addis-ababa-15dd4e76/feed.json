@@ -1,0 +1,17 @@
+{
+  "agency": {
+    "name": "Addis~Ababa",
+    "country": "XX",
+    "subdivision": null,
+    "city": null
+  },
+  "feed": {
+    "format": "gtfs",
+    "url": "https://github.com/AddisMap/AddisMapTransit-gtfs/raw/main/et-addisababa.zip",
+    "mdb_id": "f-addis~ababa",
+    "license": "ODbL-1.0"
+  },
+  "bbox": null,
+  "source": "transitland-atlas",
+  "status": "active"
+}

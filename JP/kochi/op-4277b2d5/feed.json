@@ -1,0 +1,17 @@
+{
+  "agency": {
+    "name": "津野町",
+    "country": "JP",
+    "subdivision": "Kochi",
+    "city": "Kochi"
+  },
+  "feed": {
+    "format": "gtfs",
+    "url": "https://api-public.odpt.org/api/v4/files/odpt/KochiPref/tsunotownbus.zip?date=current",
+    "mdb_id": "jp-gdjp-kochi-tsunotown-GTFS-Tsunotown_Bus",
+    "license": "CC BY 4.0"
+  },
+  "bbox": null,
+  "source": "gtfs-data.jp",
+  "status": "active"
+}

@@ -1,0 +1,17 @@
+{
+  "agency": {
+    "name": "Psta~Bus",
+    "country": "US",
+    "subdivision": "Florida",
+    "city": "The Meadows"
+  },
+  "feed": {
+    "format": "gtfs",
+    "url": "https://psta.net/latest/google_transit.zip",
+    "mdb_id": "f-dhv-psta~bus",
+    "license": null
+  },
+  "bbox": null,
+  "source": "transitland-atlas",
+  "status": "active"
+}
