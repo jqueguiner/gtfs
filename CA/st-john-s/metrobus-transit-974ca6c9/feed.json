@@ -1,0 +1,22 @@
+{
+  "agency": {
+    "name": "Metrobus Transit",
+    "country": "CA",
+    "subdivision": "Newfoundland and Labrador",
+    "city": "St. John's"
+  },
+  "feed": {
+    "format": "gtfs",
+    "url": "https://www.metrobustransit.ca/google/google_transit.zip",
+    "mdb_id": "ca-newfoundland-metrobus-transit-gtfs-758",
+    "license": "https://metrobus.com/gtfs.asp"
+  },
+  "bbox": [
+    -52.872601,
+    47.436518,
+    -52.67875,
+    47.619686
+  ],
+  "source": "mobility-database",
+  "status": "active"
+}

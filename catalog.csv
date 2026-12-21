@@ -853,10 +853,12 @@ CA,Area D (Oyster Bay/Buttle Lake),BC Transit (Campbell River Transit),https://b
 CA,Area D (Texada Island),BC Transit (Powell River Regional Transit System),https://bct.tmix.se/Tmix.Cap.TdExport.WebApi/gtfs/?operatorIds=29,mdb-2529,https://www.bctransit.com/open-data/terms-of-use,active
 CA,Area K (The Arrow Lakes),BC Transit (West Kootenay Transit System),https://bct.tmix.se/Tmix.Cap.TdExport.WebApi/gtfs/?operatorIds=20,mdb-2579,https://www.bctransit.com/open-data/terms-of-use/,active
 CA,Ashcroft,BC Transit (Ashcroft-Cache Creek-Clinton Transit System),https://bct.tmix.se/Tmix.Cap.TdExport.WebApi/gtfs/?operatorIds=38,mdb-2468,https://www.bctransit.com/open-data/terms-of-use,active
+CA,Banff,Roam Transit,https://data.trilliumtransit.com/gtfs/roamtransit-banff-ab-ca/roamtransit-banff-ab-ca.zip,ca-alberta-roam-transit-gtfs-711,,active
 CA,Barrie,Barrie Transit,http://www.myridebarrie.ca/gtfs/GTFS_ServiceAlerts.pb,rt-al-f-barrie~rt,,active
 CA,Barrie,Barrie Transit,http://www.myridebarrie.ca/gtfs/GTFS_TripUpdates.pb,rt-tr-f-barrie~rt,,active
 CA,Barrie,Barrie Transit,http://www.myridebarrie.ca/gtfs/GTFS_VehiclePositions.pb,rt-ve-f-barrie~rt,,active
 CA,Barrie,Barrie Transit,http://www.myridebarrie.ca/gtfs/Google_transit.zip,mdb-3,https://www.barrie.ca/services-payments/transportation-parking/barrie-transit/barrie-gtfs,active
+CA,Barrie,Barrie Transit,https://www.myridebarrie.ca/gtfs/Google_transit.zip,ca-ontario-barrie-transit-gtfs-3,https://www.barrie.ca/services-payments/transportation-parking/barrie-transit/barrie-gtfs,active
 CA,Barrie,Simcoe County LINX,http://metrolinx.tmix.se/gtfs/gtfs-simcoe.zip,tld-4742,,active
 CA,Belleville,Belleville Transit,https://metrolinx.tmix.se/gtfs/gtfs-belleville.zip,mdb-1858,,active
 CA,Belleville,Quinte Transit,https://myride.quintetransit.ca/gtfs/google_transit.zip,tld-4685,,active
@@ -895,6 +897,7 @@ CA,Cole Harbour,Halifax Transit,https://gtfs.halifax.ca/realtime/TripUpdate/Trip
 CA,Cole Harbour,Halifax Transit,https://gtfs.halifax.ca/realtime/Vehicle/VehiclePositions.pb,rt-ve-f-halifax~rt,,active
 CA,Cole Harbour,Halifax Transit,https://gtfs.halifax.ca/static/google_transit.zip,f-dxfy-halifaxtransit~hrm,https://data-hrm.hub.arcgis.com/pages/open-data-licence,active
 CA,Cornwall,Cornwall Transit,http://metrolinx.tmix.se/gtfs/gtfs-cornwall.zip,mdb-718,,active
+CA,Cornwall,Cornwall Transit,https://metrolinx.tmix.se/gtfs/gtfs-cornwall.zip,ca-ontario-cornwall-transit-gtfs-718,,active
 CA,Courtenay,BC Transit (Comox Valley Transit System),https://bct.tmix.se/Tmix.Cap.TdExport.WebApi/gtfs/?operatorIds=45,mdb-2524,https://www.bctransit.com/open-data/terms-of-use,active
 CA,Courtenay,bctransit comoxvalleytransitsystem rt,https://bct.tmix.se/gtfs-realtime/alerts.pb?operatorIds=45,rt-al-f-c0z4-bctransit~comoxvalleytransitsystem~rt,,active
 CA,Courtenay,bctransit comoxvalleytransitsystem rt,https://bct.tmix.se/gtfs-realtime/tripupdates.pb?operatorIds=45,rt-tr-f-c0z4-bctransit~comoxvalleytransitsystem~rt,,active
@@ -984,6 +987,7 @@ CA,Lions Bay,bctransit squamishtransitsystem rt,https://bct.tmix.se/gtfs-realtim
 CA,Lions Bay,bctransit squamishtransitsystem rt,https://bct.tmix.se/gtfs-realtime/tripupdates.pb?operatorIds=43,rt-tr-f-c2b6v-bctransit~squamishtransitsystem~rt-2,,active
 CA,Lions Bay,bctransit squamishtransitsystem rt,https://bct.tmix.se/gtfs-realtime/vehicleupdates.pb?operatorIds=43,rt-ve-f-c2b6v-bctransit~squamishtransitsystem~rt-2,,active
 CA,London,London Transit Commission,http://www.londontransit.ca/gtfsfeed/google_transit.zip,mdb-2,https://www.londontransit.ca/open-data/ltcs-open-data-terms-of-use/,active
+CA,London,London Transit Commission,https://www.londontransit.ca/gtfsfeed/google_transit.zip,ca-ontario-london-transit-commission-gtfs-2,https://www.londontransit.ca/open-data/ltcs-open-data-terms-of-use/,active
 CA,London,Middlesex County Connect,https://drive.google.com/drive/folders/1iz7wrnSoWXY_mwAVFVJdL_I0Rv6Ui5Mm,tld-5875,,active
 CA,Longueuil,Exo Chambly-Richelieu-Carignan,https://exo.quebec/xdata/citcrc/google_transit.zip,mdb-750,https://www.donneesquebec.ca/licence/,active
 CA,Longueuil,Exo Le Richelain / Roussillon,https://exo.quebec/xdata/lrrs/google_transit.zip,mdb-2142,https://exo.quebec/fr/a-propos/donnees-ouvertes,active
@@ -1002,11 +1006,13 @@ CA,Mascouche,exo mrclesmoulinsurbis rt,https://exo.chrono-saeiv.com/api/opendata
 CA,Medicine Hat,Medicine Hat Transit,https://medicinehat.tmix.se/Tmix.Cap.TdExport.WebApi/gtfs/,mdb-2591,,active
 CA,Merritt,BC Transit (Merritt),https://bct.tmix.se/Tmix.Cap.TdExport.WebApi/gtfs/?operatorIds=37,mdb-2471,https://www.bctransit.com/open-data/terms-of-use,active
 CA,Milton,Milton Transit,http://metrolinx.tmix.se/gtfs/gtfs-milton.zip,mdb-759,https://discover-milton.hub.arcgis.com/pages/disclaimer-and-terms-of-use,active
+CA,Milton,Milton Transit,https://metrolinx.tmix.se/gtfs/gtfs-milton.zip,ca-ontario-milton-transit-gtfs-759,https://discover-milton.hub.arcgis.com/pages/disclaimer-and-terms-of-use,active
 CA,Mirabel,EXO - Laurentides,https://exo.quebec/uploads/ressources-telechargeables/a-propos/donnees-ouvertes/citla/google_transit.zip,f-f257-exo~citlaurentides,CC-BY-4.0,active
 CA,Mirabel,exo citlaurentides rt,https://exo.chrono-saeiv.com/api/opendata/v1/CITLA/alert,rt-al-f-f257-exo~citlaurentides~rt,,active
 CA,Mirabel,exo citlaurentides rt,https://exo.chrono-saeiv.com/api/opendata/v1/CITLA/tripupdate,rt-tr-f-f257-exo~citlaurentides~rt,,active
 CA,Mirabel,exo citlaurentides rt,https://exo.chrono-saeiv.com/api/opendata/v1/CITLA/vehicleposition,rt-ve-f-f257-exo~citlaurentides~rt,,active
 CA,Miramichi,Miramichi Transit,http://miramichitransit.ca/GTFS/MT_GTFS_2019.01.29.b.zip,mdb-1806,,active
+CA,Miramichi,Miramichi Transit,https://miramichitransit.ca/GTFS/MT_GTFS_2019.01.29.b.zip,ca-new-brunswick-miramichi-transit-gtfs-1806,,active
 CA,Mississauga,MiWay,https://www.miapp.ca/GTFS/google_transit.zip,mdb-730,https://www.mississauga.ca/miway-transit/developer-download/,active
 CA,Moncton,Codiac Transport,https://www7.moncton.ca/opendata/google_transit.zip,mdb-1111,https://catalogue-moncton.opendata.arcgis.com/datasets/transit-files-gtfs,active
 CA,Mont-Tremblant,Bus Mont-Tremblant,https://zenbus.net/gtfs/static/download.zip?dataset=tcmt6w8qbuxm,tld-4761,,active
@@ -1108,6 +1114,7 @@ CA,Southwestern Ontario,Go Transit,https://assets.metrolinx.com/raw/upload/Docum
 CA,Squamish,BC Transit (Squamish),https://bct.tmix.se/Tmix.Cap.TdExport.WebApi/gtfs/?operatorIds=43,mdb-2563,https://www.bctransit.com/open-data/terms-of-use,active
 CA,St-Eustache,Exo Laurentides,https://exo.quebec/xdata/citla/google_transit.zip,mdb-744,https://www.donneesquebec.ca/licence/,active
 CA,St. John's,Metrobus Transit,http://www.metrobustransit.ca/google/google_transit.zip,mdb-758,https://metrobus.com/gtfs.asp,active
+CA,St. John's,Metrobus Transit,https://www.metrobustransit.ca/google/google_transit.zip,ca-newfoundland-metrobus-transit-gtfs-758,https://metrobus.com/gtfs.asp,active
 CA,St. Thomas,Railway City Transit,http://metrolinx.tmix.se/gtfs/gtfs-stthomas.zip,tld-4746,,active
 CA,Stratford,Stratford Transit,http://metrolinx.tmix.se/gtfs/gtfs-stratford.zip,tld-4744,,active
 CA,Terrace,BC Transit (Hazelton | Kitimat | Terrace),https://bct.tmix.se/Tmix.Cap.TdExport.WebApi/gtfs/?operatorIds=26,mdb-2462,https://www.bctransit.com/open-data/terms-of-use,active
@@ -1116,11 +1123,13 @@ CA,Thunder Bay,Thunder Bay Transit,http://api.nextlift.ca/gtfs-realtime/alerts.p
 CA,Thunder Bay,Thunder Bay Transit,http://api.nextlift.ca/gtfs-realtime/tripupdates.pb,rt-tr-f-thunderbay~rt,,active
 CA,Thunder Bay,Thunder Bay Transit,http://api.nextlift.ca/gtfs-realtime/vehicleupdates.pb,rt-ve-f-thunderbay~rt,,active
 CA,Thunder Bay,Thunder Bay Transit,http://api.nextlift.ca/gtfs.zip,mdb-736,,active
+CA,Thunder Bay,Thunder Bay Transit,https://api.nextlift.ca/gtfs.zip,ca-ontario-thunder-bay-transit-gtfs-736,,active
 CA,Thurso,octranspo rt,https://nextrip-public-api.azure-api.net/octranspo/gtfs-rt-tp/beta/v1/TripUpdates,rt-tr-f-f24-octranspo~rt-2,,active
 CA,Thurso,octranspo rt,https://nextrip-public-api.azure-api.net/octranspo/gtfs-rt-tp/v1/TripUpdates,rt-tr-f-f24-octranspo~rt,,active
 CA,Thurso,octranspo rt,https://nextrip-public-api.azure-api.net/octranspo/gtfs-rt-vp/v1/VehiclePositions,rt-ve-f-f24-octranspo~rt,,active
 CA,Timmins,Timmins Transit,http://metrolinx.tmix.se/gtfs/gtfs-timmins.zip,tld-4750,,active
 CA,Tofino,Bcferries~Bc~Ca,https://data.trilliumtransit.com/gtfs/bcferries-bc-ca/bcferries-bc-ca.zip,f-c0-bcferries~bc~ca,,active
+CA,Toronto,Toronto Transit Commission (TTC),https://opendata.toronto.ca/toronto.transit.commission/ttc-routes-and-schedules/OpenData_TTC_Schedules.zip,ca-ontario-toronto-transit-commission-gtfs-732,https://open.toronto.ca/dataset/ttc-routes-and-schedules/,active
 CA,Toronto,Toronto Transit Commission (TTC) via Umo IQ / NextBus,https://retro.umoiq.com/service/publicXMLFeed?command=vehicleLocations&a=ttc&t=0,rtweb-ca-toronto-transit-commission,,active
 CA,Toronto (GTHA),Metrolinx GO Transit / UP Express,https://api.openmetrolinx.com/OpenDataAPI/api/V1/Gtfs.proto/Feed/VehiclePosition,rtweb-ca-metrolinx-go-transit-up-ex,,active
 CA,Trois-Rivieres,Rivieres,https://www.donneesquebec.ca/recherche/dataset/a2d3c9de-4045-41e3-b2ea-5bb64bd8c50f/resource/71d94f75-5a36-4789-b581-a21d49dcd5f5/download,f-societe~de~transport~de~trois-rivieres,CC-BY-4.0,active
@@ -1155,6 +1164,7 @@ CA,Williams Lake,BC Transit (Williams Lake),https://bct.tmix.se/Tmix.Cap.TdExpor
 CA,Windsor,Transit Windsor,https://opendata.citywindsor.ca/Uploads/google_transit.zip,mdb-720,,active
 CA,Winnipeg,Winnipeg Transit,http://gtfs.winnipegtransit.com/google_transit.zip,mdb-717,,active
 CA,Winnipeg,Winnipeg Transit,https://api.winnipegtransit.com/v3/gtfs-rt/vehicle-positions.pb,rtweb-ca-winnipeg-transit,,active
+CA,Winnipeg,Winnipeg Transit,https://gtfs.winnipegtransit.com/google_transit.zip,ca-manitoba-winnipeg-transit-gtfs-717,,active
 CA,Yellowknife,Yellowknife Transit,https://cityexplorer.yellowknife.ca/gtfs/google_transit.zip,tld-4708,,active
 CA,Yellowknife,Yellowknife~Transit,https://passio3.com/yellowknife/passioTransit/gtfs/google_transit.zip,f-yellowknife~transit,https://www.yellowknife.ca/en/doing-business/doing-business-open-data.aspx,active
 CA,York,Union Pearson Express (UP Express),https://assets.metrolinx.com/raw/upload/Documents/Metrolinx/Open%20Data/UP-GTFS.zip,mdb-1995,https://www.gotransit.com/en/partner-with-us/software-developers,active
@@ -13554,6 +13564,7 @@ FR,Bourg-Saint-Maurice,Communauté de Communes Haute-Tarentaise,https://static.d
 FR,Bourg-Saint-Maurice,Communauté de Communes Haute-Tarentaise,https://static.data.gouv.fr/resources/funiculaire/20260622-125937/gtfs-15-06-2026-funiculaire-ads.zip,tdg-83848,lov2,active
 FR,Bourg-Saint-Maurice,Communauté de Communes Haute-Tarentaise,https://static.data.gouv.fr/resources/navettes-bourg-saint-maurice/20260609-123248/gtfs-09-06-2026-08-00-laronde-intersaison.zip,tdg-83626,lov2,active
 FR,Bourg-Saint-Maurice,Communauté de Communes Haute-Tarentaise,https://static.data.gouv.fr/resources/navettes-bourg-saint-maurice/20260908-133753/gtfs-07-09-2026-08-00.zip,tdg-83626,lov2,active
+FR,Bourg-Saint-Maurice,Communauté de Communes Haute-Tarentaise,https://static.data.gouv.fr/resources/navettes-bourg-saint-maurice/76210b43-2647-413a-84ed-adf07b0a7392/20261215-083833/gtfs-la-ronde-14-12-2026-08-00.zip,tdg-83626,lov2,active
 FR,Bourg-Saint-Maurice,Communauté de Communes Haute-Tarentaise,https://static.data.gouv.fr/resources/navettes-la-rosiere/20260703-071037/gtfs-navettes-la-rosiere-ete2026.zip,tdg-84133,lov2,active
 FR,Bourg-Saint-Maurice,Communauté de Communes Haute-Tarentaise,https://transport.data.gouv.fr/resources/83626/download?token=xdgqKBTAzhw4DSPz6zeGc4c5eW0LhwztcGv4-vpzP4U,tdg-83626,https://www.data.gouv.fr/pages/legal/licences/etalab-2.0,active
 FR,Bourg-Saint-Maurice,Communauté de Communes Haute-Tarentaise,https://transport.data.gouv.fr/resources/83848/download?token=xdgqKBTAzhw4DSPz6zeGc4c5eW0LhwztcGv4-vpzP4U,tdg-83848,https://www.data.gouv.fr/pages/legal/licences/etalab-2.0,active
@@ -13659,6 +13670,7 @@ FR,CA Agglomération d'Agen,Tempo Bus,https://static.data.gouv.fr/resources/agen
 FR,CA Agglomération d'Agen,Tempo Bus,https://static.data.gouv.fr/resources/agen-gtfs-urbain/20261027-102105/271026-gtfs-agen.zip,tdg-80245,lov2,active
 FR,CA Agglomération d'Agen,Tempo Bus,https://static.data.gouv.fr/resources/agen-gtfs-urbain/20261110-085827/gtfs-agen-pvs.zip,tdg-80245,lov2,active
 FR,CA Agglomération d'Agen,Tempo Bus,https://static.data.gouv.fr/resources/agen-gtfs-urbain/20261201-104005/gtfs-rentree-novembre-2026-destinations.zip,tdg-80245,lov2,active
+FR,CA Agglomération d'Agen,Tempo Bus,https://static.data.gouv.fr/resources/agen-gtfs-urbain/c1415ff3-7457-4b51-aead-aacbf03a474e/20261221-095723/161226-gtfs-agen.zip,tdg-80245,lov2,active
 FR,CA Amiens Métropole,Ametis,https://static.data.gouv.fr/resources/ametis/20260722-091043/gtfs-fusion-20260721-1000.zip,tdg-80223,lov2,active
 FR,CA Amiens Métropole,Ametis,https://static.data.gouv.fr/resources/ametis/20260723-085212/sae-20260723-1050.zip,tdg-80705,lov2,active
 FR,CA Amiens Métropole,Ametis,https://static.data.gouv.fr/resources/ametis/20260914-120020/gtfs-fusion-20260914-1352.zip,tdg-80223,lov2,active
@@ -13675,6 +13687,7 @@ FR,CA Amiens Métropole,Ametis,https://static.data.gouv.fr/resources/ametis/2026
 FR,CA Amiens Métropole,Ametis,https://static.data.gouv.fr/resources/ametis/20261118-104606/keolis-amiens-v1-2026-11-18.zip,tdg-80223,lov2,active
 FR,CA Amiens Métropole,Ametis,https://static.data.gouv.fr/resources/ametis/20261118-110319/keolis-amiens-v1-2026-11-18.zip,tdg-80705,lov2,active
 FR,CA Amiens Métropole,Ametis,https://static.data.gouv.fr/resources/ametis/571e3014-066d-4bd6-9f73-fb8065c928c6/20261214-130947/fusion-gtfs-cus.zip,tdg-80223,lov2,active
+FR,CA Amiens Métropole,Ametis,https://static.data.gouv.fr/resources/ametis/5bc8b7dc-0d4e-48e7-b2ec-eccfe3702c19/20261216-124852/ametis-v1-2026-12-16.zip,tdg-80705,lov2,active
 FR,CA Annemasse-Les Voirons-Agglomération,Communauté d'Agglomération Annemasse - les Voirons Agglomération,https://s3.eu-west-1.amazonaws.com/files.orchestra.ratpdev.com/networks/tp2a/exports/medias.zip,tdg-76779,lov2,active
 FR,CA Annonay Rhône Agglo,CA ANNONAY RHONE AGGLO,https://static.data.gouv.fr/resources/gtfs-reseau-scolaire-coqueligo-annonay-rhone-agglo/20251106-125325/coqueligo-coqueligo-scolaire-v9-14-gtfs-2025-11-06-13-49-31.zip,tdg-83872,lov2,active
 FR,CA Annonay Rhône Agglo,CA ANNONAY RHONE AGGLO,https://static.data.gouv.fr/resources/gtfs-reseau-scolaire-coqueligo-annonay-rhone-agglo/20260831-123340/coqueligo-coqueligo-scolaire-2026-2027-v1-test-gtfs-2026-08-31-14-32-27.zip,tdg-83872,lov2,active
@@ -13706,6 +13719,7 @@ FR,CA Cannes Pays de Lérins,Palmbus,https://static.data.gouv.fr/resources/horai
 FR,CA Cannes Pays de Lérins,Palmbus,https://static.data.gouv.fr/resources/horaires-theoriques-et-temps-reel-gtfs-gtfs-rt-du-reseau-palmbus-cannes-pays-de-lerins/20261026-080954/palmbus-cannes-fr.zip,tdg-79420,lov2,active
 FR,CA Cannes Pays de Lérins,Palmbus,https://static.data.gouv.fr/resources/horaires-theoriques-et-temps-reel-gtfs-gtfs-rt-du-reseau-palmbus-cannes-pays-de-lerins/20261027-070043/palmbus-cannes-fr.zip,tdg-79420,lov2,active
 FR,CA Cannes Pays de Lérins,Palmbus,https://static.data.gouv.fr/resources/horaires-theoriques-et-temps-reel-gtfs-gtfs-rt-du-reseau-palmbus-cannes-pays-de-lerins/47bc8088-6c72-43ad-a959-a5bbdd1aa14f/20261214-071808/palmbus-cannes-fr.zip,tdg-79420,lov2,active
+FR,CA Cannes Pays de Lérins,Palmbus,https://static.data.gouv.fr/resources/horaires-theoriques-et-temps-reel-gtfs-gtfs-rt-du-reseau-palmbus-cannes-pays-de-lerins/47bc8088-6c72-43ad-a959-a5bbdd1aa14f/20261218-102707/palmbus-cannes-fr.zip,tdg-79420,lov2,active
 FR,CA Carcassonne Agglo,Carcassonne Agglo,https://static.data.gouv.fr/resources/reseau-rtca/20260324-093822/gtfs.zip,tdg-81876,lov2,active
 FR,CA Carcassonne Agglo,Carcassonne Agglo,https://static.data.gouv.fr/resources/reseau-rtca/20260824-072005/gtfs.zip,tdg-81876,lov2,active
 FR,CA Carcassonne Agglo,Carcassonne Agglo,https://static.data.gouv.fr/resources/reseau-rtca/20260908-065313/gtfs.zip,tdg-81876,lov2,active
@@ -13737,6 +13751,7 @@ FR,CA Concarneau Cornouaille Agglomération,Région Bretagne,https://www.korrigo
 FR,CA Creil Sud Oise,Oise Mobilité - Syndicat mixte des transports collectifs de l'Oise,https://api.oisemob.cityway.fr/dataflow/offre-tc/download?provider=AXO&dataFormat=GTFS&dataProfil=OPENDATA,tdg-81072,lov2,active
 FR,CA Creil Sud Oise,Oise Mobilité - Syndicat mixte des transports collectifs de l'Oise,https://api.oisemob.cityway.fr/dataflow/tad/download?provider=AXO&dataFormat=gtfs,tdg-81645,lov2,active
 FR,CA Dinan Agglomération,Transdev • Bretagne ,https://static.data.gouv.fr/resources/reseau-urbain-dinamo/20260821-140452/gtfs-20260821-092934-dinamo.zip,tdg-79545,odc-odbl,active
+FR,CA Dinan Agglomération,Transdev • Bretagne ,https://static.data.gouv.fr/resources/reseau-urbain-dinamo/7ec415c9-a963-40fc-8350-7ca77cb824c8/20261218-084232/gtfs-20261218-092930-dinamo.zip,tdg-79545,odc-odbl,active
 FR,CA Douaisis Agglo,EVEOLE,https://static.data.gouv.fr/resources/eveole-douai-reseau-bus-du-syndicat-mixte-des-transports-du-douaisis-smtd/20260707-151337/gtfs-du-060726-au-030127.zip,tdg-79544,odc-odbl,active
 FR,CA Douaisis Agglo,EVEOLE,https://static.data.gouv.fr/resources/eveole-douai-reseau-bus-du-syndicat-mixte-des-transports-du-douaisis-smtd/20260918-141044/version-2-du-1409-au-03012027.zip,tdg-79544,odc-odbl,active
 FR,CA Douaisis Agglo,EVEOLE,https://static.data.gouv.fr/resources/eveole-douai-reseau-bus-du-syndicat-mixte-des-transports-du-douaisis-smtd/20260930-102244/version-2-du-1409-au-03012027-corrections-v01.zip,tdg-79544,odc-odbl,active
@@ -13784,6 +13799,7 @@ FR,CA Golfe du Morbihan - Vannes Agglomération,Transdev GMVA Mobilités • Kic
 FR,CA Golfe du Morbihan - Vannes Agglomération,Transdev GMVA Mobilités • Kicéo,https://static.data.gouv.fr/resources/reseau-urbain-kiceo/20261120-153541/gtfs-20261120-163134-kiceo.zip,tdg-82553,lov2,active
 FR,CA Golfe du Morbihan - Vannes Agglomération,Transdev GMVA Mobilités • Kicéo,https://static.data.gouv.fr/resources/reseau-urbain-kiceo/20261121-103309/gtfs-20261121-112920-kiceo.zip,tdg-82553,lov2,active
 FR,CA Golfe du Morbihan - Vannes Agglomération,Transdev GMVA Mobilités • Kicéo,https://static.data.gouv.fr/resources/reseau-urbain-kiceo/20261202-175132/gtfs-20261202-184928-kiceo.zip,tdg-82553,lov2,active
+FR,CA Golfe du Morbihan - Vannes Agglomération,Transdev GMVA Mobilités • Kicéo,https://static.data.gouv.fr/resources/reseau-urbain-kiceo/565533c0-64ae-44d6-9dfa-169be5b805c6/20261218-164145/gtfs-20261218-173805-kiceo.zip,tdg-82553,lov2,active
 FR,CA Grand Auch Coeur de Gascogne,Zenbus,https://zenbus.net/gtfs/static/download.zip?dataset=auch-alliance,tdg-8119,odc-odbl,active
 FR,CA Grand Belfort,Optymo - Belfort,https://static.data.gouv.fr/resources/arrets-circuits-et-horaires-du-reseau-optymo-de-belfort/20260707-090040/gtfs.zip,tdg-79374,odc-odbl,active
 FR,CA Grand Belfort,Optymo - Belfort,https://static.data.gouv.fr/resources/arrets-circuits-et-horaires-du-reseau-optymo-de-belfort/20260831-104611/gtfs.zip,tdg-79374,odc-odbl,active
@@ -13812,6 +13828,7 @@ FR,CA Intercommunale du Nord de la Réunion (CINOR),CITALIS,https://www.data.gou
 FR,CA L'Agglo Foix-Varilhes,L'agglo Foix-Varilhes,https://static.data.gouv.fr/resources/reseau-lagglo-bus-de-lagglo-foix-varilhes/20251217-143135/gtfs-1er-decembre2025.zip,tdg-25381,lov2,active
 FR,CA La Riviéra du Levant,Syndicat Mixte des Transports du Petit Cul de Sac Marin,https://static.data.gouv.fr/resources/syndicat-mixte-des-transports-du-petit-cul-de-sac-marin/20260102-170300/karulis-2026.zip,tdg-82727,lov2,active
 FR,CA La Roche-sur-Yon - Agglomération,La Roche-sur-Yon Agglomération,https://s3.eu-west-1.amazonaws.com/files.orchestra.ratpdev.com/networks/impulsyon/exports/medias.zip,tdg-79520,lov2,active
+FR,CA Lamballe Terre et Mer,Transdev • Bretagne ,https://static.data.gouv.fr/resources/reseau-urbain-distribus/148bf3a3-792f-44e2-9757-e0cc0d83afae/20261218-084811/gtfs-20261218-094644-distribus.zip,tdg-79528,odc-odbl,active
 FR,CA Lamballe Terre et Mer,Transdev • Bretagne ,https://static.data.gouv.fr/resources/reseau-urbain-distribus/20260821-140550/gtfs-20260821-102840-distribus.zip,tdg-79528,odc-odbl,active
 FR,CA Lannion-Trégor Communauté,Région Bretagne,https://www.korrigo.bzh/ftp/OPENDATA/TILT.gtfs.zip,tdg-81770,odc-odbl,active
 FR,CA Laval Agglomération,LAVAL Agglomération,https://s3.eu-west-1.amazonaws.com/files.orchestra.ratpdev.com/networks/rd-laval/exports/pan.zip,tdg-81018,odc-odbl,active
@@ -13829,6 +13846,7 @@ FR,CA Lunel Agglo,Communauté d'Agglomération Lunel Agglo,https://static.data.g
 FR,CA Lunel Agglo,Communauté d'Agglomération Lunel Agglo,https://static.data.gouv.fr/resources/offre-de-transport-du-reseau-ole-lunel-agglo-gtfs-et-gtfs-rt/20260913-175023/gtfs-lunel-agglo-reseau-ole-2026-vseptembre.zip,tdg-83852,lov2,active
 FR,CA Lunel Agglo,Communauté d'Agglomération Lunel Agglo,https://static.data.gouv.fr/resources/offre-de-transport-du-reseau-ole-lunel-agglo-gtfs-et-gtfs-rt/20261111-191537/gtfs-lunel-agglo-reseau-ole-2026-novembre.zip,tdg-83852,lov2,active
 FR,CA Maubeuge Val de Sambre,STIBUS,https://static.data.gouv.fr/resources/lot-gtfs-stibus/20260930-095550/google-transit.zip,tdg-84240,lov2,active
+FR,CA Maubeuge Val de Sambre,STIBUS,https://static.data.gouv.fr/resources/lot-gtfs-stibus/af6a58e3-2daa-4d5a-94be-7d276918bf98/20261216-075443/google-transit.zip,tdg-84240,lov2,active
 FR,CA Mont de Marsan Agglomération,Nouvelle-Aquitaine Mobilités,https://www.pigma.org/public/opendata/nouvelle_aquitaine_mobilites/publication/ca_du_marsan-aggregated-gtfs.zip,tdg-82377,odc-odbl,active
 FR,CA Montargoise et Rives du Loing (AME),Agglomération Montargoise Et rives du loing,https://static.data.gouv.fr/resources/offre-de-transports-urbain-du-reseau-amelys-gtfs/20260817-092242/gtfs-standard-06-07-2026-04-07-2027.zip,tdg-83326,lov2,active
 FR,CA Montargoise et Rives du Loing (AME),Agglomération Montargoise Et rives du loing,https://static.data.gouv.fr/resources/offre-de-transports-urbain-du-reseau-amelys-gtfs/39240e80-d3f4-4702-ba93-520fae414649/20261214-090547/gtfs-standard-04-12-2026-04-07-2027.zip,tdg-83326,lov2,active
@@ -13850,6 +13868,7 @@ FR,CA Mâconnais Beaujolais Agglomération,Mâconnais Beaujolais Agglomération,
 FR,CA Pau Béarn Pyrénées,Pau Béarn Pyrénées Mobilités,https://opendata.idelis.fr/?file=GTFS_MultiRoutes/Data.GTFS.zip,tdg-83632,lov2,active
 FR,CA Pau Béarn Pyrénées,Pau Béarn Pyrénées Mobilités,https://opendata.idelis.fr/?file=GTFS_Scolaris/Data.GTFS.zip,tdg-83631,lov2,active
 FR,CA Pays de Montbéliard Agglomération,évolitY,https://static.data.gouv.fr/resources/evolity-horaires-theoriques-de-transport-public/20260709-133238/2026-07-13-au-2027-06-11-gtfs-mpm-rs-v2.zip,tdg-81944,odc-odbl,active
+FR,CA Pornic Agglo Pays de Retz,CA PORNIC AGGLO PAYS DE RETZ,https://static.data.gouv.fr/resources/gtfs-4/32f4f032-5a5c-407b-a1f9-8b41af725bf1/20261216-104742/navette-urbaine-pornic-septembre-2026-juillet-2027-1-.zip,tdg-84353,lov2,active
 FR,CA Pornic Agglo Pays de Retz,CA PORNIC AGGLO PAYS DE RETZ,https://static.data.gouv.fr/resources/navette-estivale-saison-2026/20260819-100745/navettes-ete-2026-v6.zip,tdg-84185,lov2,active
 FR,CA Porte de l'Isère (CAPI),Communauté d'agglomération Porte de l'Isère,https://api.pysae.com/api/v4/groups/keolis-9cc4/gtfs/6a5504d0f9fc74c03997b2dd,tdg-52937,odc-odbl,active
 FR,CA Porte de l'Isère (CAPI),Communauté d'agglomération Porte de l'Isère,https://api.pysae.com/api/v4/groups/keolis-9cc4/gtfs/6ad8ae4939ffddbff1688101,tdg-52937,odc-odbl,active
@@ -13922,6 +13941,7 @@ FR,CA Thonon Agglomération,Oùra,https://api.oura3.cityway.fr/dataflow/offre-tc
 FR,CA Thonon Agglomération,Thonon Agglomération,https://static.data.gouv.fr/resources/thonon-agglomeration-donnees-gtfs/20260630-070210/gtfsrdbtdiffusion.zip,tdg-82178,lov2,active
 FR,CA Thonon Agglomération,Thonon Agglomération,https://static.data.gouv.fr/resources/thonon-agglomeration-donnees-gtfs/20260831-135752/2026.08.18-2026.12.18-gtfs-start.zip,tdg-82178,lov2,active
 FR,CA Thonon Agglomération,Thonon Agglomération,https://static.data.gouv.fr/resources/thonon-agglomeration-donnees-gtfs/7cbb883b-d0cb-4bc7-b2e0-7537afdbc86e/20261207-092115/gtfsrdbtdiffusion.zip,tdg-82178,lov2,active
+FR,CA Thonon Agglomération,Thonon Agglomération,https://static.data.gouv.fr/resources/thonon-agglomeration-donnees-gtfs/7cbb883b-d0cb-4bc7-b2e0-7537afdbc86e/20261217-083457/2026.11.16-2027.02.07-gtfs-start.zip,tdg-82178,lov2,active
 FR,CA Troyes Champagne Métropole,TCAT - Transports en Commun de l'Agglomération Troyenne,https://static.data.gouv.fr/resources/donnees-tcat-troyes-champagne-metropole-1/20260520-141045/gtfs.zip,tdg-79747,odc-odbl,active
 FR,CA Troyes Champagne Métropole,TCAT - Transports en Commun de l'Agglomération Troyenne,https://static.data.gouv.fr/resources/donnees-tcat-troyes-champagne-metropole-1/20260811-141050/gtfsnavineo.zip,tdg-79847,odc-odbl,active
 FR,CA Troyes Champagne Métropole,TCAT - Transports en Commun de l'Agglomération Troyenne,https://static.data.gouv.fr/resources/donnees-tcat-troyes-champagne-metropole-1/20260824-151748/gtfs-navineo.zip,tdg-79847,odc-odbl,active
@@ -13936,6 +13956,7 @@ FR,CA Val de Garonne Agglomération,Nouvelle-Aquitaine Mobilités,https://www.pi
 FR,CA Valence Romans Agglo,Valence Romans Mobilités,https://static.data.gouv.fr/resources/ce-jeu-de-donnees-contient-la-liste-des-arrets-des-horaires-et-des-parcours-theoriques-du-reseau-de-transport-urbain-et-interurbain-de-vrm/20260518-071358/gtfs-citea-20260517-20260628.zip,tdg-82148,lov2,active
 FR,CA Valence Romans Agglo,Valence Romans Mobilités,https://static.data.gouv.fr/resources/ce-jeu-de-donnees-contient-la-liste-des-arrets-des-horaires-et-des-parcours-theoriques-du-reseau-de-transport-urbain-et-interurbain-de-vrm/20261022-080050/gtfs-nov2026-juin2027-citea.zip,tdg-82148,lov2,active
 FR,CA Valence Romans Agglo,Valence Romans Mobilités,https://static.data.gouv.fr/resources/ce-jeu-de-donnees-contient-la-liste-des-arrets-des-horaires-et-des-parcours-theoriques-du-reseau-de-transport-urbain-et-interurbain-de-vrm/20261130-074228/gtfs-nov26-juin27-ncv.zip,tdg-82148,lov2,active
+FR,CA Valence Romans Agglo,Valence Romans Mobilités,https://static.data.gouv.fr/resources/ce-jeu-de-donnees-contient-la-liste-des-arrets-des-horaires-et-des-parcours-theoriques-du-reseau-de-transport-urbain-et-interurbain-de-vrm/46bf6b5c-68c1-4198-a982-caeee88540a3/20261216-081741/gtfs-citea-dec2026-juin2027-v2.zip,tdg-82148,lov2,active
 FR,CA Ventoux-Comtat-Venaissin (COVE),Communauté d'Agglomération Ventoux Comtat Venaissin,https://www.datasud.fr/fr/dataset/datasets/2268/resource/6459/download/,tdg-83785,lov2,active
 FR,CA Ventoux-Comtat-Venaissin (COVE),Communauté d'Agglomération Ventoux Comtat Venaissin,https://www.datasud.fr/fr/dataset/datasets/2268/resource/7220/download/,tdg-84237,lov2,active
 FR,CA Vichy Communauté,VICHY COMMUNAUTE,https://h36.hanoverdisplays.com/keolis_vichy/gtfs/prod/GTFS_Prod_keolis_vichy.zip,tdg-84137,lov2,active
@@ -13953,6 +13974,7 @@ FR,CA d'Arles-Crau-Camargue-Montagnette,ENVIA,https://static.data.gouv.fr/resour
 FR,CA d'Arles-Crau-Camargue-Montagnette,ENVIA,https://static.data.gouv.fr/resources/donnees-statiques-et-temps-reels-reseau-envia/20260917-120028/gtfs-envia-20260914.zip,tdg-82662,lov2,active
 FR,CA d'Arles-Crau-Camargue-Montagnette,ENVIA,https://static.data.gouv.fr/resources/donnees-statiques-et-temps-reels-reseau-envia/20260928-064022/gtfs-envia-20260928.zip,tdg-82662,lov2,active
 FR,CA d'Arles-Crau-Camargue-Montagnette,ENVIA,https://static.data.gouv.fr/resources/donnees-statiques-et-temps-reels-reseau-envia/20261027-075204/gtfs-envia-20261027.zip,tdg-82662,lov2,active
+FR,CA d'Arles-Crau-Camargue-Montagnette,ENVIA,https://static.data.gouv.fr/resources/donnees-statiques-et-temps-reels-reseau-envia/52216d2f-072e-4b7d-af0c-15d8d4e98b09/20261218-072107/gtfs-envia-20261218.zip,tdg-82662,lov2,active
 FR,CA d'Epinal,Fluo Grand Est,https://api.grandest2.cityway.fr/exs/GTFS?Key=OPENDATA&OperatorCode=IMAGINE,tdg-80461,lov2,active
 FR,CA de Bar-le-Duc - Sud Meuse,Fluo Grand Est,https://api.grandest2.cityway.fr/exs/GTFS?Key=OPENDATA&OperatorCode=TUB,tdg-80441,lov2,active
 FR,CA de Bastia,Communauté d'Agglomération de Bastia,https://static.data.gouv.fr/resources/via-bastia-1/20260527-142804/viabastia-viabastiav86-gtfs-20260522-105102.zip,tdg-83962,lov2,active
@@ -13974,6 +13996,7 @@ FR,CA de Nevers,Communauté d'Agglomération de Nevers,https://static.data.gouv.
 FR,CA de Nevers,Communauté d'Agglomération de Nevers,https://static.data.gouv.fr/resources/versions-des-horaires-theoriques-des-lignes-du-reseau-de-bus-au-format-gtfs/20260824-112911/gtfs-2026-09-sans-tad.zip,tdg-81227,lov2,active
 FR,CA de Nevers,Communauté d'Agglomération de Nevers,https://static.data.gouv.fr/resources/versions-des-horaires-theoriques-des-lignes-du-reseau-de-bus-au-format-gtfs/20260907-053329/gtfs-2026-09-v2.zip,tdg-81227,lov2,active
 FR,CA de Nîmes Métropole,Tango,https://static.data.gouv.fr/resources/offre-de-transport-du-reseau-tango-de-nimes-metropole-gtfs-gtfs-rt/15aeb8a5-1cca-4bb9-ae5f-b6e67e4ff2ab/20261209-155427/gtfs-production.zip,tdg-82911,lov2,active
+FR,CA de Nîmes Métropole,Tango,https://static.data.gouv.fr/resources/offre-de-transport-du-reseau-tango-de-nimes-metropole-gtfs-gtfs-rt/15aeb8a5-1cca-4bb9-ae5f-b6e67e4ff2ab/20261215-133645/gtfs-production.zip,tdg-82911,lov2,active
 FR,CA de Nîmes Métropole,Tango,https://static.data.gouv.fr/resources/offre-de-transport-du-reseau-tango-de-nimes-metropole-gtfs-gtfs-rt/20260812-135031/gtfs-production.zip,tdg-82911,lov2,active
 FR,CA de Nîmes Métropole,Tango,https://static.data.gouv.fr/resources/offre-de-transport-du-reseau-tango-de-nimes-metropole-gtfs-gtfs-rt/20260831-164550/gtfs-production.zip,tdg-82911,lov2,active
 FR,CA de Nîmes Métropole,Tango,https://static.data.gouv.fr/resources/offre-de-transport-du-reseau-tango-de-nimes-metropole-gtfs-gtfs-rt/20260901-194855/gtfs-production.zip,tdg-82911,lov2,active
@@ -14069,6 +14092,7 @@ FR,CA du Cotentin,Communauté d'agglomération Le Cotentin,https://static.data.g
 FR,CA du Cotentin,Communauté d'agglomération Le Cotentin,https://static.data.gouv.fr/resources/horaires-theoriques-et-en-temps-reel-des-bus-et-autocars-circulant-sur-le-reseau-cap-cotentin/20261005-092656/gtfs-capcotentin-250926-au-27062027.zip,tdg-79831,lov2,active
 FR,CA du Cotentin,Communauté d'agglomération Le Cotentin,https://static.data.gouv.fr/resources/horaires-theoriques-et-en-temps-reel-des-bus-et-autocars-circulant-sur-le-reseau-cap-cotentin/20261105-133233/gtfs-capcotentin-051126-au-27062027.zip,tdg-79831,lov2,active
 FR,CA du Cotentin,Communauté d'agglomération Le Cotentin,https://static.data.gouv.fr/resources/horaires-theoriques-et-en-temps-reel-des-bus-et-autocars-circulant-sur-le-reseau-cap-cotentin/20261124-151706/gtfs-capcotentin-231126-au-27062027.zip,tdg-79831,lov2,active
+FR,CA du Cotentin,Communauté d'agglomération Le Cotentin,https://static.data.gouv.fr/resources/horaires-theoriques-et-en-temps-reel-des-bus-et-autocars-circulant-sur-le-reseau-cap-cotentin/2e97c9b3-a59f-42dd-9b9e-a232fa771f21/20261215-092935/gtfs-capcotentin-15122026-au-27062027.zip,tdg-79831,lov2,active
 FR,CA du Gard Rhodanien,AGGLOMERATION DU GARD RHODANIEN,https://static.data.gouv.fr/resources/donnees-transport-2024/20260209-120436/gtfs-uggo-mtw-maj-plan-prod-02022026-2.zip,tdg-83042,lov2,active
 FR,CA du Gard Rhodanien,AGGLOMERATION DU GARD RHODANIEN,https://static.data.gouv.fr/resources/donnees-transport-2024/20261013-095421/gtfs-uggo-gtfs-25092026.zip,tdg-83042,lov2,active
 FR,CA du Grand Angoulême,STGA - réseau Möbius,https://static.data.gouv.fr/resources/horaires-theoriques-et-temps-reel-reseau-mobius/20251008-085244/gtfs-mobius-saison25-26-20250930-tad.zip,tdg-82093,odc-odbl,active
@@ -14171,11 +14195,13 @@ FR,CC Cluses-Arve et Montagnes,Communauté de communes Cluses Arve et Montagne,h
 FR,CC Cluses-Arve et Montagnes,Communauté de communes Cluses Arve et Montagne,https://static.data.gouv.fr/resources/gtfs-rentree/20261012-161539/gtfs-26-27-arvi.zip,tdg-83578,lov2,active
 FR,CC Coeur de Loire,Communauté de Communes Cœur de Loire,https://api.pysae.com/api/v4/groups/coeur-de-loire/gtfs/pub,tdg-83859,lov2,active
 FR,CC Coeur de Maurienne Arvan,COMMUNAUTE DE COMMUNES COEUR DE MAURIENNE ARVAN,https://static.data.gouv.fr/resources/transport-urbain-3cma-bus/20260630-183023/2026-07-01-3cmabus.zip,tdg-83258,lov2,active
+FR,CC Coeur de Maurienne Arvan,COMMUNAUTE DE COMMUNES COEUR DE MAURIENNE ARVAN,https://static.data.gouv.fr/resources/transport-urbain-3cma-bus/ff226a89-a0f7-4e6d-af0c-3b34b54306ae/20261217-133823/20261216-3cmabus.zip,tdg-83258,lov2,active
 FR,CC Coeur de Savoie,Communauté de communes Coeur de Savoie,https://static.data.gouv.fr/resources/montbus-transport-bus-montmelian/20261030-124634/gtfs-montbus.zip,tdg-84276,lov2,active
 FR,CC Coeur de Savoie,Communauté de communes Coeur de Savoie,https://static.data.gouv.fr/resources/navespace/20261030-125359/gtfs-navespace.zip,tdg-84277,lov2,active
 FR,CC Coeur du Var,Communauté de Communes Coeur du Var,https://api.pysae.com/api/v4/groups/lr-coeurduvar/gtfs/pub,tdg-84190,lov2,active
 FR,CC Coeur du Var,Transdev Var,https://static.data.gouv.fr/resources/le-taco-1/20260629-121934/taco-luc-en-provencev15-20260601.zip,tdg-82874,lov2,active
 FR,CC Coeur du Var,Transdev Var,https://static.data.gouv.fr/resources/le-taco-1/20260901-091118/gtfs-le-taco-28082026.zip,tdg-82874,lov2,active
+FR,CC Couesnon Marches de Bretagne,Couesnon Marches de Bretagne,https://gtfs-rt.infra-hubup.fr/couesnon/current/revision/gtfs,tdg-84352,lov2,active
 FR,CC Coutances Mer et Bocage,Syndicat mixte Atoumod,https://static.data.gouv.fr/resources/cosibus-coutances-mer-et-bocage/20260520-065200/cosibus.zip,tdg-82312,lov2,active
 FR,CC Coutances Mer et Bocage,Syndicat mixte Atoumod,https://static.data.gouv.fr/resources/cosibus-coutances-mer-et-bocage/20260825-072316/pt-th-offer-cosibus-gtfs-20260619-696-opendata.zip,tdg-82312,lov2,active
 FR,CC Côte Landes Nature,Nouvelle-Aquitaine Mobilités,https://www.pigma.org/public/opendata/nouvelle_aquitaine_mobilites/publication/digo-aggregated-gtfs.zip,tdg-83870,odc-odbl,active
@@ -14191,6 +14217,8 @@ FR,CC Intercom Bernay Terres de Normandie,Intercom Bernay Terres de Normandie,ht
 FR,CC Intercom Bernay Terres de Normandie,Intercom Bernay Terres de Normandie,https://static.data.gouv.fr/resources/reseau-transport-urbain-de-bernay/20260828-125028/gtfs-ibus-2026-2027-v2.zip,tdg-84161,lov2,active
 FR,CC Intercom de la Vire au Noireau,Intercom de la Vire au Noireau,https://static.data.gouv.fr/resources/tiva-a-la-demande-service-de-transport-a-la-demande-intercom-de-la-vire-au-noireau-2025-2026/20251208-170106/tiva-a-la-demande.zip,tdg-83770,lov2,active
 FR,CC Intercom de la Vire au Noireau,Intercom de la Vire au Noireau,https://static.data.gouv.fr/resources/tiva-scolaire-secondaires-intravire-intercom-de-la-vire-au-noireau-2025-2026/20251217-180553/sco.zip,tdg-83769,lov2,active
+FR,CC Intercom de la Vire au Noireau,Intercom de la Vire au Noireau,https://static.data.gouv.fr/resources/tiva-scolaire-secondaires-intravire-intercom-de-la-vire-au-noireau-2025-2026/78c25d0f-58ce-46e4-ba3e-c4be204f3ca7/20261218-142822/intercom-de-la-vire-au-noireau-tiva-scolaire-secondaires-a-2026-2027-gtfs.zip,tdg-84357,lov2,active
+FR,CC Intercom de la Vire au Noireau,Intercom de la Vire au Noireau,https://static.data.gouv.fr/resources/tiva-scolaire-secondaires-intravire-intercom-de-la-vire-au-noireau-2025-2026/f091c6e6-13df-4a0f-8a4c-2fb2579e3730/20261218-143003/intercom-de-la-vire-au-noireau-tiva-scolaire-secondaires-a-2025-2026-gtfs.zip,tdg-84358,lov2,active
 FR,CC Intercom de la Vire au Noireau,Intercom de la Vire au Noireau,https://static.data.gouv.fr/resources/tiva-urbain-reseau-urbain-a-vire-intercom-de-la-vire-au-noireau-2025-2026/20260102-153237/urbain.zip,tdg-83846,lov2,active
 FR,CC Jalle-Eau-Bourde,Nouvelle-Aquitaine Mobilités,https://www.pigma.org/public/opendata/nouvelle_aquitaine_mobilites/publication/jalle_eau_bourde-aggregated-gtfs.zip,tdg-81557,odc-odbl,active
 FR,CC Le Grand Charolais,Le Grand Charolais,https://static.data.gouv.fr/resources/bus-plm/20260922-120359/plm.zip,tdg-84245,lov2,active
@@ -14284,6 +14312,7 @@ FR,CC du Clermontois,Oise Mobilité - Syndicat mixte des transports collectifs d
 FR,CC du Grand Autunois Morvan,Grand Autunois Morvan,https://static.data.gouv.fr/resources/arrets-lignes-regulieres-reseau-de-transport-urbain-a-autun/20251030-071946/ligne-a-autun-ca-roule.zip,tdg-83383,odc-odbl,active
 FR,CC du Grand Langres,Fluo Grand Est,https://api.grandest2.cityway.fr/exs/GTFS?Key=OPENDATA&OperatorCode=LAN,tdg-80403,lov2,active
 FR,CC du Guillestrois et du Queyras,Communauté de communes du Guillestrois et du Queyras,https://static.data.gouv.fr/resources/reseau-de-transports-collectifs-de-la-ccgq/20260817-083208/gtfsv1.7.4.zip,tdg-82604,lov2,active
+FR,CC du Guillestrois et du Queyras,Communauté de communes du Guillestrois et du Queyras,https://static.data.gouv.fr/resources/reseau-de-transports-collectifs-de-la-ccgq/bf92984d-4441-4cad-9879-b7209acba875/20261215-111954/gtfs-ccgq-2026-2027-v1.9.1.zip,tdg-82604,lov2,active
 FR,CC du Liancourtois,Oise Mobilité - Syndicat mixte des transports collectifs de l'Oise,https://api.oisemob.cityway.fr/dataflow/offre-tc/download?provider=LELIBELLULE&dataFormat=GTFS&dataProfil=OPENDATA,tdg-83922,odc-odbl,active
 FR,CC du Liancourtois,Oise Mobilité - Syndicat mixte des transports collectifs de l'Oise,https://api.oisemob.cityway.fr/dataflow/tad/download?provider=LELIBELLULE&dataFormat=gtfs,tdg-83921,odc-odbl,active
 FR,CC du Pays Haut Val d'Alzette,Fluo Grand Est,https://api.grandest2.cityway.fr/exs/GTFS?Key=OPENDATA&OperatorCode=CITELINE,tdg-80459,lov2,active
@@ -14329,6 +14358,7 @@ FR,CU Perpignan Méditerranée Métropole,Sankéo,https://static.data.gouv.fr/re
 FR,CU Perpignan Méditerranée Métropole,Sankéo,https://static.data.gouv.fr/resources/gtfs-sankeo/20261026-132315/gtfssankeo.zip,tdg-83734,lov2,active
 FR,CU Perpignan Méditerranée Métropole,Sankéo,https://static.data.gouv.fr/resources/gtfs-sankeo/20261125-082815/gtfs-sankeo.zip,tdg-83734,lov2,active
 FR,CU Perpignan Méditerranée Métropole,Sankéo,https://static.data.gouv.fr/resources/gtfs-sankeo/2afffa1f-aa4a-4fe4-9802-4b5f82bb96c6/20261203-140545/gtfssankeo.zip,tdg-83735,lov2,active
+FR,CU Perpignan Méditerranée Métropole,Sankéo,https://static.data.gouv.fr/resources/gtfs-sankeo/2afffa1f-aa4a-4fe4-9802-4b5f82bb96c6/20261216-091438/gtfssankeo.zip,tdg-83735,lov2,active
 FR,CU d'Arras,Communauté Urbaine d'Arras,https://static.data.gouv.fr/resources/reseau-de-transport-artis/20250829-085009/gtfs-20250828-151217.zip,tdg-83372,lov2,active
 FR,CU d'Arras,Communauté Urbaine d'Arras,https://static.data.gouv.fr/resources/reseau-de-transport-artis/20260907-101441/20260901-arras-gtfs-v3.zip,tdg-83372,lov2,active
 FR,CU d'Arras,Communauté Urbaine d'Arras,https://static.data.gouv.fr/resources/reseau-de-transport-artis/20260907-142125/arras-2539-gtfs.gtfs.zip,tdg-83372,lov2,active
@@ -14611,6 +14641,7 @@ FR,Corps-Nuds,SNCF TER — Corps-Nuds,https://eu.ftp.opendatasoft.com/sncf/gtfs/
 FR,Correze,SNCF TER — Correze,https://eu.ftp.opendatasoft.com/sncf/gtfs/export-ter-gtfs-last.zip,fr-city-5bf5181cc1,,active
 FR,Corse,CORSICA LINEA,https://static.data.gouv.fr/resources/programme-des-rotations-corsica-linea/13977931-86ae-4b7a-9598-d222333a5fbd/20261203-215002/gtfszipu4bz5g.zip,tdg-83510,lov2,active
 FR,Corse,CORSICA LINEA,https://static.data.gouv.fr/resources/programme-des-rotations-corsica-linea/13977931-86ae-4b7a-9598-d222333a5fbd/20261211-215003/gtfszipqspasx.zip,tdg-83510,lov2,active
+FR,Corse,CORSICA LINEA,https://static.data.gouv.fr/resources/programme-des-rotations-corsica-linea/13977931-86ae-4b7a-9598-d222333a5fbd/20261218-215002/gtfszip344shpgneiai9j9imzu.zip,tdg-83510,lov2,active
 FR,Corse,CORSICA LINEA,https://static.data.gouv.fr/resources/programme-des-rotations-corsica-linea/20260821-205003/gtfszipnmvuj4.zip,tdg-83510,lov2,active
 FR,Corse,CORSICA LINEA,https://static.data.gouv.fr/resources/programme-des-rotations-corsica-linea/20260828-205003/gtfsziptehpkp.zip,tdg-83510,lov2,active
 FR,Corse,CORSICA LINEA,https://static.data.gouv.fr/resources/programme-des-rotations-corsica-linea/20260831-205002/gtfszipdq8dc4.zip,tdg-83510,lov2,active
@@ -14685,6 +14716,7 @@ FR,Courchevel,Société des Trois Vallées,https://static.data.gouv.fr/resources
 FR,Courchevel,Transdev Savoie,https://static.data.gouv.fr/resources/skibus-courchevel-hiver/20260703-154441/gtfs-prod-03072026-1051-1.zip,tdg-84102,lov2,active
 FR,Courchevel,Transdev Savoie,https://static.data.gouv.fr/resources/skibus-courchevel-hiver/20261123-140915/gtfs-prod-23-11-2026-10-18.zip,tdg-84102,lov2,active
 FR,Courchevel,Transdev Savoie,https://static.data.gouv.fr/resources/skibus-courchevel-hiver/20261130-095425/gtfs-prod-30112026-0826.zip,tdg-84102,lov2,active
+FR,Courchevel,Transdev Savoie,https://static.data.gouv.fr/resources/skibus-courchevel-hiver/cefefa57-65ca-4f9e-94be-c1fd3dc5551a/20261218-095321/gtfs-prod-18-12-2026-08-00.zip,tdg-84102,lov2,active
 FR,Courcy,SNCF TER — Courcy,https://eu.ftp.opendatasoft.com/sncf/gtfs/export-ter-gtfs-last.zip,fr-city-dc56275f17,,active
 FR,Courmelles,SNCF TER — Courmelles,https://eu.ftp.opendatasoft.com/sncf/gtfs/export-ter-gtfs-last.zip,fr-city-6da859d220,,active
 FR,Coursan,SNCF TER — Coursan,https://eu.ftp.opendatasoft.com/sncf/gtfs/export-ter-gtfs-last.zip,fr-city-4eaf443fe6,,active
@@ -14768,6 +14800,7 @@ FR,Dijon Métropole,DiviaMobilités,https://static.data.gouv.fr/resources/gtfs-d
 FR,Dijon Métropole,DiviaMobilités,https://static.data.gouv.fr/resources/gtfs-diviamobilites/20261116-131059/gtfs-diviamobilites-current.zip,tdg-80742,lov2,active
 FR,Dijon Métropole,DiviaMobilités,https://static.data.gouv.fr/resources/gtfs-diviamobilites/20261118-131801/gtfs-diviamobilites-current.zip,tdg-80742,lov2,active
 FR,Dijon Métropole,DiviaMobilités,https://static.data.gouv.fr/resources/gtfs-diviamobilites/20261201-121047/gtfs-diviamobilites-current.zip,tdg-80742,lov2,active
+FR,Dijon Métropole,DiviaMobilités,https://static.data.gouv.fr/resources/gtfs-diviamobilites/e0dbd217-15cd-4e28-9459-211a27511a34/20261221-091920/gtfs-diviamobilites-current.zip,tdg-80742,lov2,active
 FR,Dinard,SNCF TER — Dinard,https://eu.ftp.opendatasoft.com/sncf/gtfs/export-ter-gtfs-last.zip,fr-city-4bf0833099,,active
 FR,Dinge,SNCF TER — Dinge,https://eu.ftp.opendatasoft.com/sncf/gtfs/export-ter-gtfs-last.zip,fr-city-245d31ba9e,,active
 FR,Dinsheim-sur-Bruche,SNCF TER — Dinsheim-sur-Bruche,https://eu.ftp.opendatasoft.com/sncf/gtfs/export-ter-gtfs-last.zip,fr-city-3489361677,,active
@@ -15938,8 +15971,10 @@ FR,Normandie,Syndicat mixte Atoumod,https://static.data.gouv.fr/resources/base-d
 FR,Normandie,Syndicat mixte Atoumod,https://static.data.gouv.fr/resources/base-de-donnees-multimodale-des-reseaux-de-transport-public-normands/20261127-084748/pt-th-offer-atoumod-gtfs-20261126-594-opendata.zip,tdg-81942,lov2,active
 FR,Normandie,Syndicat mixte Atoumod,https://static.data.gouv.fr/resources/base-de-donnees-multimodale-des-reseaux-de-transport-public-normands/20261201-080446/pt-th-offer-atoumod-gtfs-20261201-304-opendata.zip,tdg-81942,lov2,active
 FR,Normandie,Syndicat mixte Atoumod,https://static.data.gouv.fr/resources/base-de-donnees-multimodale-des-reseaux-de-transport-public-normands/3873ccc7-44d9-40f3-a133-920944af0c29/20261208-091741/pt-th-offer-atoumod-gtfs-20261208-561-opendata.zip,tdg-81942,lov2,active
+FR,Normandie,Syndicat mixte Atoumod,https://static.data.gouv.fr/resources/base-de-donnees-multimodale-des-reseaux-de-transport-public-normands/3873ccc7-44d9-40f3-a133-920944af0c29/20261217-144023/pt-th-offer-atoumod-gtfs-20261217-856-opendata.zip,tdg-81942,lov2,active
 FR,Normandie,Syndicat mixte Atoumod,https://static.data.gouv.fr/resources/nomad-car-region-normandie/20260820-122844/pt-th-offer-nomad-gtfs-20260820-816-opendata-1-.zip,tdg-82317,lov2,active
 FR,Normandie,Syndicat mixte Atoumod,https://static.data.gouv.fr/resources/nomad-car-region-normandie/20261127-082559/pt-th-offer-nomad-gtfs-20261126-594-opendata.zip,tdg-82317,lov2,active
+FR,Normandie,Syndicat mixte Atoumod,https://static.data.gouv.fr/resources/nomad-car-region-normandie/f8955564-7fed-43c6-bc6d-628bfd0f7923/20261218-102446/pt-th-offer-nomad-gtfs-20261218-324-opendata.zip,tdg-82317,lov2,active
 FR,Normandie,Syndicat mixte Atoumod,https://transport.data.gouv.fr/resources/81942/download?token=xdgqKBTAzhw4DSPz6zeGc4c5eW0LhwztcGv4-vpzP4U,tdg-81942,https://www.data.gouv.fr/pages/legal/licences/etalab-2.0,active
 FR,Normandie,Syndicat mixte Atoumod,https://transport.data.gouv.fr/resources/82317/download?token=xdgqKBTAzhw4DSPz6zeGc4c5eW0LhwztcGv4-vpzP4U,tdg-82317,https://www.data.gouv.fr/pages/legal/licences/etalab-2.0,active
 FR,Norroy-les-Pont-a-Mousson,SNCF TER — Norroy-les-Pont-a-Mousson,https://eu.ftp.opendatasoft.com/sncf/gtfs/export-ter-gtfs-last.zip,fr-city-99926933ae,,active
@@ -16007,6 +16042,7 @@ FR,Oullins,SNCF TER — Oullins,https://eu.ftp.opendatasoft.com/sncf/gtfs/export
 FR,Ouveillan,Le Grand Narbonne Communauté d'Agglomération,https://www.data.gouv.fr/api/1/datasets/r/21ca2b77-505b-4c4c-9154-a044e61b8560,tdg-82661,https://www.data.gouv.fr/pages/legal/licences/etalab-2.0,active
 FR,Oyonnax,SNCF TER — Oyonnax,https://eu.ftp.opendatasoft.com/sncf/gtfs/export-ter-gtfs-last.zip,fr-city-e75d3d6ea0,,active
 FR,Oz,"Loopi, Mobilité Touristique",https://static.data.gouv.fr/resources/telecabine-eau-dolle-express-allemond-oz/179d2464-f007-4005-976e-a7fd98eabcfe/20261214-110832/gtfstelecabineeaudolleexpresshiver2026avril2027-c.zip,tdg-83994,lov2,active
+FR,Oz,"Loopi, Mobilité Touristique",https://static.data.gouv.fr/resources/telecabine-eau-dolle-express-allemond-oz/179d2464-f007-4005-976e-a7fd98eabcfe/20261216-124255/gtfstelecabineeaudolleexpresshiver2026avril2027-d.zip,tdg-83994,lov2,active
 FR,Oz,"Loopi, Mobilité Touristique",https://static.data.gouv.fr/resources/telecabine-eau-dolle-express-allemond-oz/20260609-173342/telecabine-eau-dolle-express-allemondoz202620260609.zip,tdg-83994,lov2,active
 FR,Oz,"Loopi, Mobilité Touristique",https://static.data.gouv.fr/resources/telecabine-eau-dolle-express-allemond-oz/20260831-084938/gtfs-telecabine-eau-dolle-express-hiver-2026-avril-2027.zip,tdg-83994,lov2,active
 FR,Oz,"Loopi, Mobilité Touristique",https://static.data.gouv.fr/resources/telecabine-eau-dolle-express-allemond-oz/20261118-085259/gtfs-telecabine-eau-dolle-express-hiver-2026-avril-2027-b.zip,tdg-83994,lov2,active
@@ -16118,6 +16154,7 @@ FR,Pontorson,Syndicat mixte Atoumod,https://static.data.gouv.fr/resources/navett
 FR,Pontorson,Syndicat mixte Atoumod,https://static.data.gouv.fr/resources/navette-pontorson-le-mont-saint-michel/20261012-072518/pt-th-offer-navettestmichel-gtfs-20261012-334-opendata.zip,tdg-83642,lov2,active
 FR,Pontorson,Syndicat mixte Atoumod,https://static.data.gouv.fr/resources/navette-pontorson-le-mont-saint-michel/20261109-142453/montstmichelmaj.zip,tdg-83642,lov2,active
 FR,Pontorson,Syndicat mixte Atoumod,https://static.data.gouv.fr/resources/navette-pontorson-le-mont-saint-michel/20261117-093858/pt-th-offer-navettestmichel-gtfs-20261112-729-opendata.zip,tdg-83642,lov2,active
+FR,Pontorson,Syndicat mixte Atoumod,https://static.data.gouv.fr/resources/navette-pontorson-le-mont-saint-michel/7e0312ef-a6e0-41ab-a75a-2b782a4b1d6b/20261215-145455/pt-th-offer-navettestmichel-gtfs-20261215-947-opendata.zip,tdg-83642,lov2,active
 FR,Pontrieux,SNCF TER — Pontrieux,https://eu.ftp.opendatasoft.com/sncf/gtfs/export-ter-gtfs-last.zip,fr-city-bd8d9517f7,,active
 FR,Porcheville,SNCF TER — Porcheville,https://eu.ftp.opendatasoft.com/sncf/gtfs/export-ter-gtfs-last.zip,fr-city-d5c02e41d9,,active
 FR,Pornic,SNCF TER — Pornic,https://eu.ftp.opendatasoft.com/sncf/gtfs/export-ter-gtfs-last.zip,fr-city-18d837e713,,active
@@ -16459,6 +16496,7 @@ FR,Saint-Malo,Brittany Ferries,https://static.data.gouv.fr/resources/horaires-de
 FR,Saint-Malo,Brittany Ferries,https://static.data.gouv.fr/resources/horaires-des-traversees-brittany-ferries/20261125-223126/gtfs-brittanyferries.zip,tdg-83427,lov2,active
 FR,Saint-Malo,Brittany Ferries,https://static.data.gouv.fr/resources/horaires-des-traversees-brittany-ferries/20261202-223108/gtfs-brittanyferries.zip,tdg-83427,lov2,active
 FR,Saint-Malo,Brittany Ferries,https://static.data.gouv.fr/resources/horaires-des-traversees-brittany-ferries/2b1461b3-da9c-42ad-92b9-ea78b198ff0c/20261209-223105/gtfs-brittanyferries.zip,tdg-83427,lov2,active
+FR,Saint-Malo,Brittany Ferries,https://static.data.gouv.fr/resources/horaires-des-traversees-brittany-ferries/2b1461b3-da9c-42ad-92b9-ea78b198ff0c/20261216-223115/gtfs-brittanyferries.zip,tdg-83427,lov2,active
 FR,Saint-Malo,SNCF TER — Saint-Malo,https://eu.ftp.opendatasoft.com/sncf/gtfs/export-ter-gtfs-last.zip,fr-city-d7d4fc1548,,active
 FR,Saint-Mamert-du-Gard,SNCF TER — Saint-Mamert-du-Gard,https://eu.ftp.opendatasoft.com/sncf/gtfs/export-ter-gtfs-last.zip,fr-city-c01037dd11,,active
 FR,Saint-Mamet-la-Salvetat,SNCF TER — Saint-Mamet-la-Salvetat,https://eu.ftp.opendatasoft.com/sncf/gtfs/export-ter-gtfs-last.zip,fr-city-9156f8ecd4,,active
@@ -17083,6 +17121,7 @@ FR,national,COMPAGNIE AUTOBUS DE MONACO,https://static.data.gouv.fr/resources/gt
 FR,national,COMPAGNIE AUTOBUS DE MONACO,https://static.data.gouv.fr/resources/gtfs-3/20261020-040031/gtfs.zip,tdg-83756,lov2,active
 FR,national,COMPAGNIE AUTOBUS DE MONACO,https://static.data.gouv.fr/resources/gtfs-3/20261203-095715/gtfs.zip,tdg-83756,lov2,active
 FR,national,COMPAGNIE AUTOBUS DE MONACO,https://static.data.gouv.fr/resources/gtfs-3/2f510784-2957-48e3-b01c-b0e4f9938da7/20261214-050053/gtfs.zip,tdg-83756,lov2,active
+FR,national,COMPAGNIE AUTOBUS DE MONACO,https://static.data.gouv.fr/resources/gtfs-3/2f510784-2957-48e3-b01c-b0e4f9938da7/20261221-050029/gtfs.zip,tdg-83756,lov2,active
 FR,national,Cable~Courchevel~Fr,https://www.data.gouv.fr/api/1/datasets/r/a61e0a07-2dfe-4d53-a8e5-46e6d36bcc63,f-cable~courchevel~fr,etalab-2.0,active
 FR,national,Cbus~Chateaubriant~Fr,https://www.data.gouv.fr/api/1/datasets/r/2234503f-83b0-46fc-8cb7-ad09050c6b5a,f-cbus~chateaubriant~fr,https://transport.data.gouv.fr/datasets/cbus-5,active
 FR,national,Colette~Les~Saisies~Fr,https://www.data.gouv.fr/api/1/datasets/r/089cbb8d-6ed6-4e9b-b017-fbb657925bd3,f-colette~les~saisies~fr,etalab-2.0,active
@@ -17135,6 +17174,7 @@ FR,national,Nouvelle-Aquitaine Mobilités,https://www.pigma.org/public/opendata/
 FR,national,Obc~Fr,https://www.data.gouv.fr/api/1/datasets/r/0be5ca56-c951-483b-b206-a25c3c759872,f-obc~fr,etalab-2.0,active
 FR,national,Ole~Lunel~Fr,https://www.data.gouv.fr/api/1/datasets/r/c125f0fc-3582-411c-bda6-9a8dcfc366fc,f-ole~lunel~fr,etalab-2.0,active
 FR,national,PACO,https://static.data.gouv.fr/resources/horaires-des-lignes-dautocar-paco-gtfs/21c129a2-3bc5-4376-a89f-aca8c36bd872/20261214-161047/paco-gtfs.zip,tdg-84341,lov2,active
+FR,national,PACO,https://static.data.gouv.fr/resources/horaires-des-lignes-dautocar-paco-gtfs/21c129a2-3bc5-4376-a89f-aca8c36bd872/20261221-041029/paco-gtfs.zip,tdg-84341,lov2,active
 FR,national,Passo~Seau~Pass~Fr,https://transport.data.gouv.fr/resources/80439/download,f-passo~seau~pass~fr,ODbL-1.0,active
 FR,national,Paysdesecrins~Seau~Pays~Fr,https://transport.data.gouv.fr/resources/83467/download,f-paysdesecrins~seau~pays~fr,ODbL-1.0,active
 FR,national,Public Transport Germany,https://download.gtfs.de/germany/nv_free/latest.zip,mdb-1090,https://www.nvbw.de/open-data/lizenz,active
@@ -20953,6 +20993,7 @@ GB,national,Islay Sea Safari,https://data.bus-data.dft.gov.uk/timetable/download
 GB,national,Isle Valley Transport,https://data.bus-data.dft.gov.uk/timetable/download/gtfs-file/all/,gb-op-c0c427f860,OGL-UK-3.0,active
 GB,national,Isle of Hoy Development Trust,https://data.bus-data.dft.gov.uk/timetable/download/gtfs-file/all/,gb-op-fe7fc27c37,OGL-UK-3.0,active
 GB,national,Itchenor Ferry,https://data.bus-data.dft.gov.uk/timetable/download/gtfs-file/all/,gb-op-3bf48bedad,OGL-UK-3.0,active
+GB,national,J & D S Halcrow,https://data.bus-data.dft.gov.uk/timetable/download/gtfs-file/all/,gb-op-3eebfa7af9,OGL-UK-3.0,active
 GB,national,J P Minibus,https://data.bus-data.dft.gov.uk/timetable/download/gtfs-file/all/,gb-op-345f0bf73f,OGL-UK-3.0,active
 GB,national,J R Dent Coaches,https://data.bus-data.dft.gov.uk/timetable/download/gtfs-file/all/,gb-op-dce52de9cb,OGL-UK-3.0,active
 GB,national,J R Services,https://data.bus-data.dft.gov.uk/timetable/download/gtfs-file/all/,gb-op-69f70edb04,OGL-UK-3.0,active
@@ -21039,6 +21080,7 @@ GB,national,Minsterley,https://data.bus-data.dft.gov.uk/timetable/download/gtfs-
 GB,national,Moffat & Williamson,https://data.bus-data.dft.gov.uk/timetable/download/gtfs-file/all/,gb-op-9fed7a239d,OGL-UK-3.0,active
 GB,national,Moray Council,https://data.bus-data.dft.gov.uk/timetable/download/gtfs-file/all/,gb-op-cc1cc4431d,OGL-UK-3.0,active
 GB,national,Morris Travel,https://data.bus-data.dft.gov.uk/timetable/download/gtfs-file/all/,gb-op-33fadc464c,OGL-UK-3.0,active
+GB,national,Motts Travel,https://data.bus-data.dft.gov.uk/timetable/download/gtfs-file/all/,gb-op-5e5055454e,OGL-UK-3.0,active
 GB,national,Mountbatten Water Taxis,https://data.bus-data.dft.gov.uk/timetable/download/gtfs-file/all/,gb-op-461a51d655,OGL-UK-3.0,active
 GB,national,Moving People,https://data.bus-data.dft.gov.uk/timetable/download/gtfs-file/all/,gb-op-a9afdbdbec,OGL-UK-3.0,active
 GB,national,Mudeford Ferry,https://data.bus-data.dft.gov.uk/timetable/download/gtfs-file/all/,gb-op-d90df396b6,OGL-UK-3.0,active
@@ -21106,6 +21148,7 @@ GB,national,Preston Bus,https://data.bus-data.dft.gov.uk/timetable/download/gtfs
 GB,national,Pulhams Coaches,https://data.bus-data.dft.gov.uk/timetable/download/gtfs-file/all/,gb-op-4dcb042e98,OGL-UK-3.0,active
 GB,national,Quality Line,https://data.bus-data.dft.gov.uk/timetable/download/gtfs-file/all/,gb-op-b20927cc1b,OGL-UK-3.0,active
 GB,national,R & J Coaches,https://data.bus-data.dft.gov.uk/timetable/download/gtfs-file/all/,gb-op-c7c6000186,OGL-UK-3.0,active
+GB,national,R Robertson & Son,https://data.bus-data.dft.gov.uk/timetable/download/gtfs-file/all/,gb-op-7d5dd67f2a,OGL-UK-3.0,active
 GB,national,RS Taxis and Minicoaches,https://data.bus-data.dft.gov.uk/timetable/download/gtfs-file/all/,gb-op-28782db392,OGL-UK-3.0,active
 GB,national,Reading Buses,https://data.bus-data.dft.gov.uk/timetable/download/gtfs-file/all/,gb-op-71e034d124,OGL-UK-3.0,active
 GB,national,Reading RailAir,https://data.bus-data.dft.gov.uk/timetable/download/gtfs-file/all/,gb-op-f853de3e1b,OGL-UK-3.0,active
@@ -22766,6 +22809,7 @@ JP,Kochi,とさでん交通株式会社,https://api.gtfs-data.jp/v2/organization
 JP,Kochi,とさでん交通株式会社,https://api.gtfs-data.jp/v2/organizations/tosaden-kotsu/feeds/GTFS-Tosadentraffic_Regularbus/files/feed.zip?rid=current,jbda-tosaden-kotsu-GTFS-Tosadentraffic_Regularbus,https://creativecommons.org/licenses/by/4.0/deed.ja,active
 JP,Kochi,とさでん交通株式会社,https://api.gtfs-data.jp/v2/organizations/tosaden-kotsu/feeds/GTFS-Tosadentraffic_Streetcar/files/feed.zip,jp-tosaden-kotsu-gtfs-tosadentraffic-streetcar,CC BY 4.0,active
 JP,Kochi,ジェイアール四国バス株式会社 高知支店,https://api.gtfs-data.jp/v2/organizations/jr-shikoku-bus-kochi/feeds/GTFS-JRbus_Otochi/files/feed.zip,jp-jr-shikoku-bus-kochi-gtfs-jrbus-otochi,CC BY 4.0,active
+JP,Kochi,三原村,https://api-public.odpt.org/api/v4/files/odpt/KochiPref/miharavillagebus.zip?date=current,jp-gdjp-miharavillage-GTFS-Miharavill_Bus,CC BY 4.0,active
 JP,Kochi,三原村,https://api.gtfs-data.jp/v2/organizations/miharavillage/feeds/GTFS-Miharavill_Bus/files/feed.zip,jp-miharavillage-gtfs-miharavill-bus,CC BY 4.0,active
 JP,Kochi,中土佐町,https://api.gtfs-data.jp/v2/organizations/nakatosatown/feeds/GTFS-Nakatosatown_Bus/files/feed.zip,jp-nakatosatown-gtfs-nakatosatown-bus,CC BY 4.0,active
 JP,Kochi,仁淀川町,https://api.gtfs-data.jp/v2/organizations/niyodogawatown/feeds/GTFS-Niyodogawatown_Townsbus/files/feed.zip,jp-niyodogawatown-gtfs-niyodogawatown-townsbus,CC BY 4.0,active
@@ -22776,7 +22820,9 @@ JP,Kochi,公益財団法人高知県観光コンベンション協会,https://ap
 JP,Kochi,北川村,https://api.gtfs-data.jp/v2/organizations/kitagawavillage/feeds/GTFS-Kitagawavill_Bus/files/feed.zip,jp-kitagawavillage-gtfs-kitagawavill-bus,CC BY 4.0,active
 JP,Kochi,南国市,https://api.gtfs-data.jp/v2/organizations/nangokucity/feeds/GTFS-Nankokucity_AirportShare/files/feed.zip,jp-nangokucity-gtfs-nankokucity-airportshare,CC BY 4.0,active
 JP,Kochi,南国市,https://api.gtfs-data.jp/v2/organizations/nangokucity/feeds/GTFS-Nankokucity_Bus/files/feed.zip,jp-nangokucity-gtfs-nankokucity-bus,CC BY 4.0,active
+JP,Kochi,四万十市,https://api-public.odpt.org/api/v4/files/odpt/KochiPref/shimantocitybus.zip?date=current,jp-gdjp-shimantocity-GTFS-Shimantocity_Bus,CC BY 4.0,active
 JP,Kochi,四万十市,https://api.gtfs-data.jp/v2/organizations/shimantocity/feeds/GTFS-Shimantocity_Bus/files/feed.zip,jp-shimantocity-gtfs-shimantocity-bus,CC BY 4.0,active
+JP,Kochi,四万十町,https://api-public.odpt.org/api/v4/files/odpt/KochiPref/shimantotownbus.zip?date=current,jp-gdjp-shimantotown-GTFS-Shimantotown_Bus,CC BY 4.0,active
 JP,Kochi,四万十町,https://api.gtfs-data.jp/v2/organizations/shimantotown/feeds/GTFS-Shimantotown_Bus/files/feed.zip,jp-shimantotown-gtfs-shimantotown-bus,CC BY 4.0,active
 JP,Kochi,土佐市,https://api.gtfs-data.jp/v2/organizations/tosacity/feeds/GTFS-Tosacity_Bus/files/feed.zip,jp-tosacity-gtfs-tosacity-bus,CC BY 4.0,active
 JP,Kochi,土佐清水市,https://api-public.odpt.org/api/v4/files/odpt/KochiPref/tosashimizucitybus.zip?date=current,jp-gdjp-tosashimizucity-GTFS-Tosashimizucity_Bus,CC BY 4.0,active
@@ -22806,6 +22852,7 @@ JP,Kochi,株式会社高知駅前観光,https://api.gtfs-data.jp/v2/organization
 JP,Kochi,株式会社高知駅前観光,https://api.gtfs-data.jp/v2/organizations/kochi-ekimae-kanko/feeds/GTFS-Ekimae_Expressbus/files/feed.zip?rid=current,jbda-kochi-ekimae-kanko-GTFS-Ekimae_Expressbus,https://creativecommons.org/licenses/by/4.0/deed.ja,active
 JP,Kochi,津野町,https://api-public.odpt.org/api/v4/files/odpt/KochiPref/tsunotownbus.zip?date=current,jp-gdjp-kochi-tsunotown-GTFS-Tsunotown_Bus,CC BY 4.0,active
 JP,Kochi,津野町,https://api.gtfs-data.jp/v2/organizations/kochi-tsunotown/feeds/GTFS-Tsunotown_Bus/files/feed.zip,jp-kochi-tsunotown-gtfs-tsunotown-bus,CC BY 4.0,active
+JP,Kochi,田野町,https://api-public.odpt.org/api/v4/files/odpt/KochiPref/tanotownbus.zip?date=current,jp-gdjp-tanotown-GTFS-Tanotown_Bus,CC BY 4.0,active
 JP,Kochi,田野町,https://api.gtfs-data.jp/v2/organizations/tanotown/feeds/GTFS-Tanotown_Bus/files/feed.zip,jp-tanotown-gtfs-tanotown-bus,CC BY 4.0,active
 JP,Kochi,芸西村,https://api.gtfs-data.jp/v2/organizations/geiseivillage/feeds/GTFS-Geiseivill_Bus/files/feed.zip,jp-geiseivillage-gtfs-geiseivill-bus,CC BY 4.0,active
 JP,Kochi,須崎市,https://api.gtfs-data.jp/v2/organizations/kochi-suzakicity/feeds/GTFS-Susakicity_Bus/files/feed.zip,jp-kochi-suzakicity-gtfs-susakicity-bus,CC BY 4.0,active
@@ -24731,6 +24778,7 @@ LU,Luxembourg City,AVL (Autobus de la Ville de Luxembourg),https://download.data
 LU,Luxembourg City,AVL (Autobus de la Ville de Luxembourg),https://download.data.public.lu/resources/horaires-et-arrets-des-transport-publics-gtfs/20261120-065017/gtfs-20261119-20261212.zip,lu-avl,CC-BY-4.0,active
 LU,Luxembourg City,AVL (Autobus de la Ville de Luxembourg),https://download.data.public.lu/resources/horaires-et-arrets-des-transport-publics-gtfs/20261203-062736/gtfs-20261202-20270702.zip,lu-avl,CC-BY-4.0,active
 LU,Luxembourg City,AVL (Autobus de la Ville de Luxembourg),https://download.data.public.lu/resources/horaires-et-arrets-des-transport-publics-gtfs/20261210-082335/gtfs-20261209-20270702.zip,lu-avl,CC-BY-4.0,active
+LU,Luxembourg City,AVL (Autobus de la Ville de Luxembourg),https://download.data.public.lu/resources/horaires-et-arrets-des-transport-publics-gtfs/20261217-055251/gtfs-20261216-20270702.zip,lu-avl,CC-BY-4.0,active
 LU,Mamer,mobiliteit.lu — Mamer,https://download.data.public.lu/resources/horaires-et-arrets-des-transport-publics-gtfs/20260821-055311/gtfs-20260819-20261212.zip,lu-city-21627cceea,,active
 LU,Manternach,mobiliteit.lu — Manternach,https://download.data.public.lu/resources/horaires-et-arrets-des-transport-publics-gtfs/20260821-055311/gtfs-20260819-20261212.zip,lu-city-0b5b6658d8,,active
 LU,Medernach,mobiliteit.lu — Medernach,https://download.data.public.lu/resources/horaires-et-arrets-des-transport-publics-gtfs/20260821-055311/gtfs-20260819-20261212.zip,lu-city-0b26273bdd,,active
@@ -25582,6 +25630,7 @@ NL,Zwartebroek,OVapi/NDOV — Zwartebroek,https://gtfs.ovapi.nl/nl/gtfs-nl.zip,n
 NL,Zwijndrecht,OVapi/NDOV — Zwijndrecht,https://gtfs.ovapi.nl/nl/gtfs-nl.zip,nl-city-cad94a4e01,,active
 NL,Zwolle,OVapi/NDOV — Zwolle,https://gtfs.ovapi.nl/nl/gtfs-nl.zip,nl-city-36d123ee12,,active
 NL,national,Arriva,https://gtfs.ovapi.nl/nl/gtfs-nl.zip,nl-op-15f2ef8a4b,CC0,active
+NL,national,Bentheimer Eisenbahn,https://gtfs.ovapi.nl/nl/gtfs-nl.zip,nl-op-f630bafa31,CC0,active
 NL,national,Bentheimer Eisenbahn AG,https://gtfs.ovapi.nl/nl/gtfs-nl.zip,nl-op-781774e776,CC0,active
 NL,national,Blauwnet,https://gtfs.ovapi.nl/nl/gtfs-nl.zip,nl-op-ef85ccce4d,CC0,active
 NL,national,Blauwnet Arriva,https://gtfs.ovapi.nl/nl/gtfs-nl.zip,nl-op-58831af92f,CC0,active
@@ -25978,6 +26027,7 @@ PT,Porto,Metro do Porto,https://dadosabertos.cm-porto.pt/dataset/713a680c-9e19-1
 PT,Porto,Metro do Porto,https://opendata.porto.digital/dataset/15f22603-a216-492a-ab1c-40b1d8aa2f08/resource/33c45455-2a97-481b-8295-bd410d2c31cb/download/horarios_gtfs_mdp_17_07_2026.zip,pt-horarios-paragens-e-rotas-em-formato-gtfs,CC0-1.0,active
 PT,Porto,Metro do Porto,https://opendata.porto.digital/dataset/15f22603-a216-492a-ab1c-40b1d8aa2f08/resource/4dc24490-d349-4ca5-a1c8-64707334a3d9/download/horarios_gtfs_mdp_08_09_2026.zip,pt-horarios-paragens-e-rotas-em-formato-gtfs,CC0-1.0,active
 PT,Porto,STCP — Sociedade de Transportes Colectivos do Porto,https://dadosabertos.cm-porto.pt/dataset/71490e40-9e19-11f1-84ed-6abdb6d5cf34/resource/94ad1662-e033-4ccf-b63c-8806f124c3dc/download/gtfs_feed.zip,pt-horarios-paragens-e-rotas-stcp,CC0-1.0,active
+PT,Porto,STCP — Sociedade de Transportes Colectivos do Porto,https://dadosabertos.cm-porto.pt/dataset/71490e40-9e19-11f1-84ed-6abdb6d5cf34/resource/cbf5d1b1-4b8d-408c-9429-39ce96d57bb2/download/gtfs_feed.zip,pt-horarios-paragens-e-rotas-stcp,CC0-1.0,active
 PT,Porto,STCP — Sociedade de Transportes Colectivos do Porto,https://opendata.porto.digital/dataset/5275c986-592c-43f5-8f87-aabbd4e4f3a4/resource/042603c9-4eae-4f9d-88a1-b443892e21cf/download/gtfs_feed.zip,pt-horarios-paragens-e-rotas-em-formato-gtfs-stcp,CC0-1.0,active
 PT,Porto,STCP — Sociedade de Transportes Colectivos do Porto,https://opendata.porto.digital/dataset/5275c986-592c-43f5-8f87-aabbd4e4f3a4/resource/2bfd5b9e-5f09-49df-af33-3df622b2f3c9/download/gtfs_feed.zip,pt-horarios-paragens-e-rotas-em-formato-gtfs-stcp,CC0-1.0,active
 PT,Porto,STCP — Sociedade de Transportes Colectivos do Porto,https://opendata.porto.digital/dataset/5275c986-592c-43f5-8f87-aabbd4e4f3a4/resource/383e249e-3cf5-4abd-b51e-ec3a860b2223/download/gtfs_feed.zip,pt-horarios-paragens-e-rotas-em-formato-gtfs-stcp,CC0-1.0,active
@@ -26693,7 +26743,10 @@ US,Adams Center,Jefferson County Public Transit (JCPT),https://feeds.gtfsfoundry
 US,Adams County,Adams County,https://data.trilliumtransit.com/gtfs/adamscounty-co-us/adamscounty-co-us--flex-v2.zip,mdb-2156,,active
 US,Adams County,Regional Transportation District,https://www.rtd-denver.com/files/gtfs/google_transit_flex.zip,mdb-2054,,active
 US,Agua Fria,Santa~Fe~Trails,https://santafenm.gov/media/files/public_works/gtfs.zip,f-santa~fe~trails,,active
+US,Aguanga,Tritontransit,https://api.us.sparelabs.com/v1/fixedRoute/public/21c87bba-e136-41bc-ba9a-191bdb3e08e4/gtfs.zip,f-9muy-tritontransit,,active
 US,Aguanga,Tritontransit,https://rmp-wapps.ucsd.edu/Shuttles-GTFS/GTFS-rt/tritontransit-ca-us.zip,f-9muy-tritontransit,,active
+US,Aguanga,tritontransit rt,https://api.us.sparelabs.com/v1/fixedRoute/public/21c87bba-e136-41bc-ba9a-191bdb3e08e4/gtfs-rt/service-alerts.pb,rt-al-f-9muy-tritontransit~rt-2,,active
+US,Aguanga,tritontransit rt,https://api.us.sparelabs.com/v1/fixedRoute/public/21c87bba-e136-41bc-ba9a-191bdb3e08e4/gtfs-rt/trip-updates.pb,rt-tr-f-9muy-tritontransit~rt-2,,active
 US,Aguanga,tritontransit rt,https://api.us.sparelabs.com/v1/fixedRoute/public/21c87bba-e136-41bc-ba9a-191bdb3e08e4/gtfs-rt/vehicle-positions.pb,rt-ve-f-9muy-tritontransit~rt-2,,active
 US,Aguanga,tritontransit rt,https://rmp-wapps.ucsd.edu/Shuttles-GTFS/GTFS-rt/Alerts.pb,rt-al-f-9muy-tritontransit~rt,,active
 US,Aguanga,tritontransit rt,https://rmp-wapps.ucsd.edu/Shuttles-GTFS/GTFS-rt/TripUpdates.pb,rt-tr-f-9muy-tritontransit~rt,,active
@@ -28488,6 +28541,9 @@ US,Sylva,Jacksoncountync,https://gtfs.transitportal.org/CurrentGTFS/Jackson%20Co
 US,Syracuse,Centro,https://www.centro.org/CentroGTFS/CentroGTFS.zip,mdb-534,,active
 US,Taft,Taft Area Transit,https://gtfs.calitp.org/production/TaftGTFS.zip,mdb-2236,,active
 US,Tallahassee,Starmetro,https://www.talgov.com/Uploads/Public/documents/starmetro/GTFS.zip,f-djkj-starmetro,,active
+US,Tallahassee,starmetro rt,http://167.75.254.5/TMGTFSRealTimeWebService/Alert/Alerts.pb,rt-al-f-djkj-starmetro~rt,,active
+US,Tallahassee,starmetro rt,http://167.75.254.5/TMGTFSRealTimeWebService/TripUpdate/TripUpdates.pb,rt-tr-f-djkj-starmetro~rt,,active
+US,Tallahassee,starmetro rt,http://167.75.254.5/TMGTFSRealTimeWebService/Vehicle/VehiclePositions.pb,rt-ve-f-djkj-starmetro~rt,,active
 US,Tangipahoa Parish,Tangipahoa Voluntary Council on Aging,http://rapid.nationalrtap.org/GTFSFileManagement/UserUploadFiles/11510/tangipahoa_gtfs.zip,ntd-60196,,active
 US,Tazewell County,Four County Transit,https://data.trilliumtransit.com/gtfs/fourcounty-va-us/fourcounty-va-us--flex-v2.zip,mdb-2448,,active
 US,Tazewell County,Four County Transit,https://data.trilliumtransit.com/gtfs/fourcounty-va-us/fourcounty-va-us.zip,mdb-2308,,active
@@ -28891,6 +28947,7 @@ US,national,Danapointtrolley~Ca~Us,https://passio3.com/dptrolley/passioTransit/g
 US,national,Danville~Il~Us,https://danvillemasstransit.tripshot.com/v1/gtfs.zip,f-danville~il~us,,active
 US,national,Danville~Il~Us,https://www.ridedmt.org/home/showpublisheddocument/1979/638712314709900000,f-danville~il~us,,active
 US,national,Dart~Douglascounty~Nv~Us,https://rapid.nationalrtap.org/GTFSFileManagement/UserUploadFiles/14782/DART_douglas_co_nv_gtfs.zip,f-dart~douglascounty~nv~us,,active
+US,national,Decatur~Il~Us,https://api.us.sparelabs.com/v1/fixedRoute/public/513eeac6-e9a6-41b2-8ebe-ecc614b4f96e/gtfs.zip,f-decatur~il~us,,active
 US,national,Delmarvacommunityservicesinc~Md~Us,https://rapid.nationalrtap.org/GTFSFileManagement/UserUploadFiles/13663/dcsdct_gtfs.zip,f-delmarvacommunityservicesinc~md~us,,active
 US,national,Districtdepartmentoftransportation~Dc~Us,https://rapid.nationalrtap.org/GTFSFileManagement/UserUploadFiles/13768/Streetcar.zip,f-districtdepartmentoftransportation~dc~us,,active
 US,national,Districtthree~Va~Us,https://data.trilliumtransit.com/gtfs/districtthree-va-us/districtthree-va-us.zip,f-districtthree~va~us,,active
@@ -29319,6 +29376,7 @@ XX,national,Benzie~Transportation~Authority~Mi~Us~Flex,https://miruralmobility.o
 XX,national,Bermibusa,https://gtfs-source-feeds.transit.land/es-nap-2063.zip,f-bermibusa,https://nap.transportes.gob.es/licencia-datos,active
 XX,national,Bilbobus,https://gtfs-source-feeds.transit.land/es-nap-1460.zip,f-bilbobus,https://nap.transportes.gob.es/licencia-datos,active
 XX,national,Brightline~Trails,https://feed.gobrightline.com/bl_gtfs.zip,f-brightline~trails,,active
+XX,national,Busdénia,https://gtfs-source-feeds.transit.land/es-nap-2590.zip,f-busdénia,https://nap.transportes.gob.es/licencia-datos,active
 XX,national,Bus~Urbano~De~Segovia,https://gtfs-source-feeds.transit.land/es-nap-1559.zip,f-bus~urbano~de~segovia,https://nap.transportes.gob.es/licencia-datos,active
 XX,national,Cadillac~Wexford~Transportation~Authority~Mi~Us~Flex,https://miruralmobility.org/wp-content/uploads/2025/05/OneDrive_1_5-13-2025.zip#Cadillac_Wexford_Transportation_Authority.zip,f-cadillac~wexford~transportation~authority~mi~us~flex,,active
 XX,national,Cambria County Transit Authority,https://rapid.nationalrtap.org/GTFSFileManagement/UserUploadFiles/13064/_IP_GTFS.zip,f-cambria~county~transit~authority~inclinedplane,,active
@@ -29386,6 +29444,15 @@ XX,national,Manistee~County~Transportation~Mi~Us~Flex,https://miruralmobility.or
 XX,national,Mankato~Mn~Us~Flex,https://data.trilliumtransit.com/gtfs/mankato-mn-us/mankato-mn-us--flex-v2.zip,f-mankato~mn~us~flex,,active
 XX,national,Manresa~Bus,https://gtfs-source-feeds.transit.land/es-nap-2170.zip,f-manresa~bus,https://nap.transportes.gob.es/licencia-datos,active
 XX,national,Manteca~Transit~Paratransit~Flex,https://gtfs.dds.dot.ca.gov/gtfs_files/MantecaTransitParatransitFlex.zip,f-manteca~transit~paratransit~flex,,active
+XX,national,Matsuecity~Furue~Community~Bus,https://api.gtfs-data.jp/v2/organizations/matsuecity/feeds/Furue-Community-Bus/files/feed.zip,f-matsuecity~furue~community~bus,CC0-1.0,active
+XX,national,Matsuecity~Higashiizumo~Community~Bus,https://api.gtfs-data.jp/v2/organizations/matsuecity/feeds/Higashiizumo-Community-Bus/files/feed.zip,f-matsuecity~higashiizumo~community~bus,CC0-1.0,active
+XX,national,Matsuecity~Honjo~Mochida~Community~Bus,https://api.gtfs-data.jp/v2/organizations/matsuecity/feeds/Honjo-Mochida-Community-Bus/files/feed.zip,f-matsuecity~honjo~mochida~community~bus,CC0-1.0,active
+XX,national,Matsuecity~Kashima~Community~Bus,https://api.gtfs-data.jp/v2/organizations/matsuecity/feeds/Kashima-Community-Bus/files/feed.zip,f-matsuecity~kashima~community~bus,CC0-1.0,active
+XX,national,Matsuecity~Mihonoseki~Community~Bus,https://api.gtfs-data.jp/v2/organizations/matsuecity/feeds/Mihonoseki-Community-Bus/files/feed.zip,f-matsuecity~mihonoseki~community~bus,CC0-1.0,active
+XX,national,Matsuecity~Mitsu~Community~Bus,https://api.gtfs-data.jp/v2/organizations/matsuecity/feeds/Mitsu-Community-Bus/files/feed.zip,f-matsuecity~mitsu~community~bus,CC0-1.0,active
+XX,national,Matsuecity~Shimane~Community~Bus,https://api.gtfs-data.jp/v2/organizations/matsuecity/feeds/Shimane-Community-Bus/files/feed.zip,f-matsuecity~shimane~community~bus,CC0-1.0,active
+XX,national,Matsuecity~Tamayu~Community~Bus,https://api.gtfs-data.jp/v2/organizations/matsuecity/feeds/Tamayu-Community-Bus/files/feed.zip,f-matsuecity~tamayu~community~bus,CC0-1.0,active
+XX,national,Matsuecity~Yakumo~Community~Bus,https://api.gtfs-data.jp/v2/organizations/matsuecity/feeds/Yakumo-Community-Bus/files/feed.zip,f-matsuecity~yakumo~community~bus,CC0-1.0,active
 XX,national,Metrotenerife,https://gtfs-source-feeds.transit.land/es-nap-1690.zip,f-metrotenerife,https://nap.transportes.gob.es/licencia-datos,active
 XX,national,Metro~De~Granada,https://gtfs-source-feeds.transit.land/es-nap-1568.zip,f-metro~de~granada,https://nap.transportes.gob.es/licencia-datos,active
 XX,national,Metro~De~Sevilla,https://gtfs-source-feeds.transit.land/es-nap-1583.zip,f-metro~de~sevilla,https://nap.transportes.gob.es/licencia-datos,active
@@ -29906,6 +29973,9 @@ XX,national,gunnisonvalleyrta rt,https://api.goswift.ly/real-time/gunnison/gtfs-
 XX,national,hakodatecity alllines jp rt,https://api-public.odpt.org/api/v4/gtfs/realtime/odpt_HakodateCity_Alllines_alert,rt-al-f-hakodatecity~alllines~jp~rt,,active
 XX,national,hakodatecity alllines jp rt,https://api-public.odpt.org/api/v4/gtfs/realtime/odpt_HakodateCity_Alllines_trip_update,rt-tr-f-hakodatecity~alllines~jp~rt,,active
 XX,national,hakodatecity alllines jp rt,https://api-public.odpt.org/api/v4/gtfs/realtime/odpt_HakodateCity_Alllines_vehicle,rt-ve-f-hakodatecity~alllines~jp~rt,,active
+XX,national,hakubavalley bus hakubavalley nagano jp rt,https://realtime.gtfs.info/hvshuttle/alert.pb,rt-al-f-hakubavalley~bus~hakubavalley~nagano~jp~rt,,active
+XX,national,hakubavalley bus hakubavalley nagano jp rt,https://realtime.gtfs.info/hvshuttle/trip_update.pb,rt-tr-f-hakubavalley~bus~hakubavalley~nagano~jp~rt,,active
+XX,national,hakubavalley bus hakubavalley nagano jp rt,https://realtime.gtfs.info/hvshuttle/vehicle.pb,rt-ve-f-hakubavalley~bus~hakubavalley~nagano~jp~rt,,active
 XX,national,hartransit ct us rt,https://passio3.com/hart/passioTransit/gtfs/realtime/serviceAlerts,rt-al-f-hartransit~ct~us~rt,,active
 XX,national,hartransit ct us rt,https://passio3.com/hart/passioTransit/gtfs/realtime/tripUpdates,rt-tr-f-hartransit~ct~us~rt,,active
 XX,national,hartransit ct us rt,https://passio3.com/hart/passioTransit/gtfs/realtime/vehiclePositions,rt-ve-f-hartransit~ct~us~rt,,active
@@ -30391,6 +30461,8 @@ XX,national,reseau nord martinique fr rt,https://ext.saemartinique.ovh:4435/Prof
 XX,national,reseau nord martinique fr rt,https://ext.saemartinique.ovh:4435/ProfilGtfsRt2_0RSProducer-Nord/TripUpdate.pb,rt-tr-f-reseau~nord~martinique~fr~rt,,active
 XX,national,reseau nord martinique fr rt,https://ext.saemartinique.ovh:4435/ProfilGtfsRt2_0RSProducer-Nord/VehiclePosition.pb,rt-ve-f-reseau~nord~martinique~fr~rt,,active
 XX,national,rezo seau dugrandverdun fr rt,https://proxy.transport.data.gouv.fr/resource/fluo-rezo-verdun-gtfs-rt-trip-update,rt-tr-f-rezo~seau~dugrandverdun~fr~rt,,active
+XX,national,ripta rt,https://api.goswift.ly/real-time/ripta/gtfs-rt-trip-updates,rt-tr-f-ripta~rt-2,,active
+XX,national,ripta rt,https://api.goswift.ly/real-time/ripta/gtfs-rt-vehicle-positions,rt-ve-f-ripta~rt-2,,active
 XX,national,river valley transit authority rt,https://my.ridervt.com/InfoPoint/GTFS-Realtime.ashx?Type=Alert,rt-al-f-river~valley~transit~authority~rt,,active
 XX,national,river valley transit authority rt,https://my.ridervt.com/InfoPoint/GTFS-Realtime.ashx?Type=TripUpdate,rt-tr-f-river~valley~transit~authority~rt,,active
 XX,national,river valley transit authority rt,https://my.ridervt.com/InfoPoint/GTFS-Realtime.ashx?Type=VehiclePosition,rt-ve-f-river~valley~transit~authority~rt,,active

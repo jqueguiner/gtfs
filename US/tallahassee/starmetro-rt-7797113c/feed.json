@@ -1,0 +1,17 @@
+{
+  "agency": {
+    "name": "starmetro rt",
+    "country": "US",
+    "subdivision": "Florida",
+    "city": "Tallahassee"
+  },
+  "feed": {
+    "format": "gtfs",
+    "url": "http://167.75.254.5/TMGTFSRealTimeWebService/TripUpdate/TripUpdates.pb",
+    "mdb_id": "rt-tr-f-djkj-starmetro~rt",
+    "license": null
+  },
+  "bbox": null,
+  "source": "gtfs-rt",
+  "status": "active"
+}

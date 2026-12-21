@@ -1,0 +1,22 @@
+{
+  "agency": {
+    "name": "Cornwall Transit",
+    "country": "CA",
+    "subdivision": "Ontario",
+    "city": "Cornwall"
+  },
+  "feed": {
+    "format": "gtfs",
+    "url": "https://metrolinx.tmix.se/gtfs/gtfs-cornwall.zip",
+    "mdb_id": "ca-ontario-cornwall-transit-gtfs-718",
+    "license": null
+  },
+  "bbox": [
+    -74.77124,
+    45.0104676437,
+    -74.67393,
+    45.0626772444
+  ],
+  "source": "mobility-database",
+  "status": "active"
+}

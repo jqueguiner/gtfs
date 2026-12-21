@@ -1,0 +1,22 @@
+{
+  "agency": {
+    "name": "Milton Transit",
+    "country": "CA",
+    "subdivision": "Ontario",
+    "city": "Milton"
+  },
+  "feed": {
+    "format": "gtfs",
+    "url": "https://metrolinx.tmix.se/gtfs/gtfs-milton.zip",
+    "mdb_id": "ca-ontario-milton-transit-gtfs-759",
+    "license": "https://discover-milton.hub.arcgis.com/pages/disclaimer-and-terms-of-use"
+  },
+  "bbox": [
+    -79.89257,
+    43.48015,
+    -79.82503,
+    43.54222
+  ],
+  "source": "mobility-database",
+  "status": "active"
+}

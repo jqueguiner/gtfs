@@ -1,0 +1,17 @@
+{
+  "agency": {
+    "name": "hakubavalley bus hakubavalley nagano jp rt",
+    "country": "XX",
+    "subdivision": null,
+    "city": null
+  },
+  "feed": {
+    "format": "gtfs",
+    "url": "https://realtime.gtfs.info/hvshuttle/alert.pb",
+    "mdb_id": "rt-al-f-hakubavalley~bus~hakubavalley~nagano~jp~rt",
+    "license": null
+  },
+  "bbox": null,
+  "source": "gtfs-rt",
+  "status": "active"
+}

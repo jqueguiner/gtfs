@@ -1,0 +1,17 @@
+{
+  "agency": {
+    "name": "四万十町",
+    "country": "JP",
+    "subdivision": "Kochi",
+    "city": "Kochi"
+  },
+  "feed": {
+    "format": "gtfs",
+    "url": "https://api-public.odpt.org/api/v4/files/odpt/KochiPref/shimantotownbus.zip?date=current",
+    "mdb_id": "jp-gdjp-shimantotown-GTFS-Shimantotown_Bus",
+    "license": "CC BY 4.0"
+  },
+  "bbox": null,
+  "source": "gtfs-data.jp",
+  "status": "active"
+}

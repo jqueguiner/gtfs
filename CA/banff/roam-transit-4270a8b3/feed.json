@@ -1,0 +1,22 @@
+{
+  "agency": {
+    "name": "Roam Transit",
+    "country": "CA",
+    "subdivision": "Alberta",
+    "city": "Banff"
+  },
+  "feed": {
+    "format": "gtfs",
+    "url": "https://data.trilliumtransit.com/gtfs/roamtransit-banff-ab-ca/roamtransit-banff-ab-ca.zip",
+    "mdb_id": "ca-alberta-roam-transit-gtfs-711",
+    "license": null
+  },
+  "bbox": [
+    -116.212714404789,
+    50.8997692685086,
+    -114.0599361464,
+    51.4252040530679
+  ],
+  "source": "mobility-database",
+  "status": "active"
+}

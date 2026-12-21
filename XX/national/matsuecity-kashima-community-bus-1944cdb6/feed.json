@@ -1,0 +1,17 @@
+{
+  "agency": {
+    "name": "Matsuecity~Kashima~Community~Bus",
+    "country": "XX",
+    "subdivision": null,
+    "city": null
+  },
+  "feed": {
+    "format": "gtfs",
+    "url": "https://api.gtfs-data.jp/v2/organizations/matsuecity/feeds/Kashima-Community-Bus/files/feed.zip",
+    "mdb_id": "f-matsuecity~kashima~community~bus",
+    "license": "CC0-1.0"
+  },
+  "bbox": null,
+  "source": "transitland-atlas",
+  "status": "active"
+}

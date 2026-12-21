@@ -1,0 +1,17 @@
+{
+  "agency": {
+    "name": "ripta rt",
+    "country": "XX",
+    "subdivision": null,
+    "city": null
+  },
+  "feed": {
+    "format": "gtfs",
+    "url": "https://api.goswift.ly/real-time/ripta/gtfs-rt-vehicle-positions",
+    "mdb_id": "rt-ve-f-ripta~rt-2",
+    "license": null
+  },
+  "bbox": null,
+  "source": "gtfs-rt",
+  "status": "active"
+}

@@ -1,0 +1,22 @@
+{
+  "agency": {
+    "name": "London Transit Commission",
+    "country": "CA",
+    "subdivision": "Ontario",
+    "city": "London"
+  },
+  "feed": {
+    "format": "gtfs",
+    "url": "https://www.londontransit.ca/gtfsfeed/google_transit.zip",
+    "mdb_id": "ca-ontario-london-transit-commission-gtfs-2",
+    "license": "https://www.londontransit.ca/open-data/ltcs-open-data-terms-of-use/"
+  },
+  "bbox": [
+    -81.36311,
+    42.905244,
+    -81.137591,
+    43.051188
+  ],
+  "source": "mobility-database",
+  "status": "active"
+}

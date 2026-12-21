@@ -1,0 +1,22 @@
+{
+  "agency": {
+    "name": "Toronto Transit Commission (TTC)",
+    "country": "CA",
+    "subdivision": "Ontario",
+    "city": "Toronto"
+  },
+  "feed": {
+    "format": "gtfs",
+    "url": "https://opendata.toronto.ca/toronto.transit.commission/ttc-routes-and-schedules/OpenData_TTC_Schedules.zip",
+    "mdb_id": "ca-ontario-toronto-transit-commission-gtfs-732",
+    "license": "https://open.toronto.ca/dataset/ttc-routes-and-schedules/"
+  },
+  "bbox": [
+    -79.649908,
+    43.591811,
+    -79.123111,
+    43.909707
+  ],
+  "source": "mobility-database",
+  "status": "active"
+}

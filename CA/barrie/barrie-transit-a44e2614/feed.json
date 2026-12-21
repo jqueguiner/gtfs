@@ -1,0 +1,22 @@
+{
+  "agency": {
+    "name": "Barrie Transit",
+    "country": "CA",
+    "subdivision": "Ontario",
+    "city": "Barrie"
+  },
+  "feed": {
+    "format": "gtfs",
+    "url": "https://www.myridebarrie.ca/gtfs/Google_transit.zip",
+    "mdb_id": "ca-ontario-barrie-transit-gtfs-3",
+    "license": "https://www.barrie.ca/services-payments/transportation-parking/barrie-transit/barrie-gtfs"
+  },
+  "bbox": [
+    -79.74063237,
+    44.3218044,
+    -79.61089569,
+    44.42020676
+  ],
+  "source": "mobility-database",
+  "status": "active"
+}

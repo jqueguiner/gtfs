@@ -1,0 +1,22 @@
+{
+  "agency": {
+    "name": "Winnipeg Transit",
+    "country": "CA",
+    "subdivision": "Manitoba",
+    "city": "Winnipeg"
+  },
+  "feed": {
+    "format": "gtfs",
+    "url": "https://gtfs.winnipegtransit.com/google_transit.zip",
+    "mdb_id": "ca-manitoba-winnipeg-transit-gtfs-717",
+    "license": null
+  },
+  "bbox": [
+    -97.32299682965768,
+    49.763940715545736,
+    -96.96269333563112,
+    49.96947367856984
+  ],
+  "source": "mobility-database",
+  "status": "active"
+}

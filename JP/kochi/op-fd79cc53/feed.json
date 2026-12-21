@@ -1,0 +1,17 @@
+{
+  "agency": {
+    "name": "三原村",
+    "country": "JP",
+    "subdivision": "Kochi",
+    "city": "Kochi"
+  },
+  "feed": {
+    "format": "gtfs",
+    "url": "https://api-public.odpt.org/api/v4/files/odpt/KochiPref/miharavillagebus.zip?date=current",
+    "mdb_id": "jp-gdjp-miharavillage-GTFS-Miharavill_Bus",
+    "license": "CC BY 4.0"
+  },
+  "bbox": null,
+  "source": "gtfs-data.jp",
+  "status": "active"
+}
